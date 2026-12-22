@@ -1,0 +1,9 @@
+{
+  "model_name": "BGE-M3 (multilingual)",
+  "model_id": "BAAI/bge-m3",
+  "query_prefix": "",
+  "passage_prefix": "",
+  "passage_text": "doc_title + '. ' + text",
+  "top_k": 3,
+  "cutoff": 0.53
+}

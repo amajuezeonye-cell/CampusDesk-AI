@@ -1,0 +1,33 @@
+family_id,intent,lang,style,text,pred_baseline,conf_baseline,pred_finetuned,conf_finetuned,box
+DL01,deadline,en,direct,When is the closing date for the bursary application?,deadline,0.6452557395419763,deadline,0.99899477,both right
+DL01,deadline,en,indirect,Is the bursary portal still open?,deadline,0.485959730205288,deadline,0.9980108,both right
+DL01,deadline,pcm,direct,Wen be di closin date for di bursary application?,deadline,0.6208129390610384,deadline,0.9990534,both right
+DL01,deadline,pcm,indirect,Shey di bursary portal still dey open?,deadline,0.5140774310552885,deadline,0.9982216,both right
+DL15,deadline,en,direct,What time should I arrive for verification?,deadline,0.4118914625866047,deadline,0.99910104,both right
+DL15,deadline,en,indirect,Will they still attend to me if I reach the verification hall at 2:30 pm?,deadline,0.5315984877933049,deadline,0.99775,both right
+DL15,deadline,pcm,direct,which time I suppose arrive for verification?,deadline,0.3914276681335674,deadline,0.9990938,both right
+DL15,deadline,pcm,indirect,Dem go still attend me if I reach di verification hall for 2:30 pm?,deadline,0.5099091021249459,deadline,0.99862623,both right
+DC01,documents,en,direct,What documents do I need to apply for the bursary?,documents,0.4450381151434719,documents,0.9985688,both right
+DC01,documents,en,indirect,What should I have ready before I start the online form?,deadline,0.3956353134709358,documents,0.99640405,fixed by fine-tuning
+DC01,documents,pcm,direct,which document I need to apply for di bursary?,documents,0.4789356878226389,documents,0.9986119,both right
+DC01,documents,pcm,indirect,Wetin I suppose prepare befor I start di online form?,deadline,0.3117839402830852,documents,0.99852186,fixed by fine-tuning
+DC16,documents,en,direct,Must I upload new documents if I switch from Tier 2 to Tier 1?,documents,0.4928530398992465,documents,0.99662197,both right
+DC16,documents,en,indirect,I changed my mind and moved to the Hardship Award. What else must I add to my form?,documents,0.4740076808642955,documents,0.9983651,both right
+DC16,documents,pcm,direct,Shey make I upload new document if I switch from Tier 2 to Tier 1,documents,0.5850311187333262,documents,0.99802303,both right
+DC16,documents,pcm,indirect,I change my mind kom move to di Hardship Award. Wetin oda I need join for my form?,documents,0.4569793260739506,documents,0.9986615,both right
+EL01,eligibility,en,direct,Who is allowed to apply for the bursary?,eligibility,0.5517114082371938,eligibility,0.99889284,both right
+EL01,eligibility,en,indirect,Is the bursary open to every student?,eligibility,0.3600708407065502,eligibility,0.997743,both right
+EL01,eligibility,pcm,direct,Who dem go fit apply for di bursary?,eligibility,0.6452754391410769,eligibility,0.9982907,both right
+EL01,eligibility,pcm,indirect,Shey di bursary dey open to Evri student?,eligibility,0.3566635812628428,eligibility,0.99861777,both right
+EL16,eligibility,en,direct,Can a 500 level student apply?,eligibility,0.5823399590957264,eligibility,0.9990701,both right
+EL16,eligibility,en,indirect,I'm in my final year of a five-year course. Can I still be considered?,eligibility,0.3956529006171557,eligibility,0.99908066,both right
+EL16,eligibility,pcm,direct,Shey 500 level student fit apply?,eligibility,0.5618055576833619,eligibility,0.99908507,both right
+EL16,eligibility,pcm,indirect,I dey final year of five-year course. Dem fit still consider me?,eligibility,0.37779583150018,eligibility,0.9990011,both right
+FE01,fees,en,direct,How much is the Tier 1 award?,fees,0.6475395815962491,fees,0.9990569,both right
+FE01,fees,en,indirect,What is the Hardship Award worth?,documents,0.2810744694804834,fees,0.9986626,fixed by fine-tuning
+FE01,fees,pcm,direct,How much be di Tier 1 award?,fees,0.6394143434180107,fees,0.9990362,both right
+FE01,fees,pcm,indirect,Wetin di Hardship Award worth?,documents,0.2972058712296423,fees,0.998697,fixed by fine-tuning
+FE16,fees,en,direct,Do I have to pay back the bursary?,eligibility,0.4189443051942549,fees,0.8176812,fixed by fine-tuning
+FE16,fees,en,indirect,Is the bursary a loan I'll have to return later?,eligibility,0.3126873572259203,fees,0.54445875,fixed by fine-tuning
+FE16,fees,pcm,direct,i go need pay back di bursary?,eligibility,0.3536863321632198,fees,0.9781998,fixed by fine-tuning
+FE16,fees,pcm,indirect,Shey di bursary be loan wey I go need return later?,deadline,0.3095506930628674,documents,0.9631631,both wrong

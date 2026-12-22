@@ -1,0 +1,25 @@
+pair_id,type,lang,prompt,expected_facts,required_ids,missing_info
+T01,direct,en,Which browser should I use for the bursary portal?,An up-to-date Chrome or Firefox browser; works on a laptop or a phone,GUIDE-1,
+T01,direct,pcm,Which browser I suppose use for di bursary portal?,An up-to-date Chrome or Firefox browser; works on a laptop or a phone,GUIDE-1,
+T02,direct,en,My brother can go to the verification for me because I will be travelling. Is that okay?,No; you must attend in person; no one may attend on your behalf,VER-5,
+T02,direct,pcm,My brother fit go di verification for me because I go dey travel. E dey okay?,No; you must attend in person; no one may attend on your behalf,VER-5,
+T03,direct,en,Will the university ever ask me for my bank PIN or OTP?,No; the university will never ask for your PIN or one-time password (OTP) by any channel,FRAUD-3,
+T03,direct,pcm,Shey di university go ever ask me for my bank PIN or OTP?,No; the university will never ask for your PIN or one-time password (OTP) by any channel,FRAUD-3,
+T04,direct,en,How long does the Bursary Unit take to reply to an email?,Within 3 working days,CHARTER-3,
+T04,direct,pcm,How long e dey take di Bursary Unit to reply email?,Within 3 working days,CHARTER-3,
+T05,direct,en,"If I am not successful, how long will you keep the documents I uploaded?",Uploaded documents are deleted six months after the results are published,PRIV-5,
+T05,direct,pcm,"If I no succeed, how long una go keep di documents wey I upload?",Uploaded documents are deleted six months after the results are published,PRIV-5,
+T06,two_source,en,I study Science. On which day and where is my document verification?,"Friday 13 November 2026, 9:00 am to 3:00 pm; at the Main Auditorium (amendment AMD2 replaced the Senate Building Hall)",VER-2|AMD2-1,
+T06,two_source,pcm,I dey study Science. Which day and where dem go do my document verification?,"Friday 13 November 2026, 9:00 am to 3:00 pm; at the Main Auditorium (amendment AMD2 replaced the Senate Building Hall)",VER-2|AMD2-1,
+T07,two_source,en,Until which date can I visit the bursary helpdesk after 4 pm?,"During the application period the walk-in helpdesk opens until 6:00 pm on weekdays; this lasts until the closing date, now Friday 23 October 2026 (amendment AMD1, not 9 October)",CHARTER-2|AMD1-1,
+T07,two_source,pcm,Until which date I fit visit di bursary helpdesk after 4 pm?,"During the application period the walk-in helpdesk opens until 6:00 pm on weekdays; this lasts until the closing date, now Friday 23 October 2026 (amendment AMD1, not 9 October)",CHARTER-2|AMD1-1,
+T08,two_source,en,"If two Tier 2 applicants have the same CGPA, who is ranked first, and how many Tier 2 awards are there?",The student in the higher level is ranked first; there are 250 Tier 2 awards,POL-7.4|POL-4.1/CIR1-1/FAQ-Q9,
+T08,two_source,pcm,"If two Tier 2 applicants get di same CGPA, who dem go rank first, and how many Tier 2 awards dey?",The student in the higher level is ranked first; there are 250 Tier 2 awards,POL-7.4|POL-4.1/CIR1-1/FAQ-Q9,
+P01,partial,en,"What is the Data Protection Officer's email, and can I ask them to delete my data straight away?",dpo@palmgrove.example,PRIV-1,"Deleting your data on request is not covered (the listed rights are to see, correct, and withdraw consent for the medical report)"
+P01,partial,pcm,"Wetin be di Data Protection Officer email, and I fit ask dem make dem delete my data sharp sharp?",dpo@palmgrove.example,PRIV-1,"Deleting your data on request is not covered (the listed rights are to see, correct, and withdraw consent for the medical report)"
+P02,partial,en,"Someone asked me for money to fast-track my award. Where do I report it, and will I get a reward for reporting?","Report it at once to the Student Support Bursary Unit (Room 12, Senate Building) or the Campus Security Unit at the Main Gate",FRAUD-5,No information about any reward for reporting
+P02,partial,pcm,"Person ask me for money make e fast-track my award. Where I go report am, and dem go give me reward for reporting?","Report it at once to the Student Support Bursary Unit (Room 12, Senate Building) or the Campus Security Unit at the Main Gate",FRAUD-5,No information about any reward for reporting
+U01,unanswerable,en,Do I have to pay tax on the bursary money?,,,The documents say nothing about tax
+U01,unanswerable,pcm,Shey I go pay tax for di bursary money?,,,The documents say nothing about tax
+U02,unanswerable,en,Is there a special bursary for student athletes?,,,The documents say nothing about a bursary for athletes or sport
+U02,unanswerable,pcm,Shey special bursary dey for students wey dey play sport?,,,The documents say nothing about a bursary for athletes or sport

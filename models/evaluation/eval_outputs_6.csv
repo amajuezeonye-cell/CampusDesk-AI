@@ -1,0 +1,110 @@
+pair_id,type,lang,prompt,intent,intent_confidence,searched,outcome,english_answer,final_answer,citations,guard_problems,required_ids,recall_strict,recall_sent,expected_facts,missing_info,supported,unknown_handled,consistent,notes
+T01,direct,en,Which browser should I use for the bursary portal?,documents,0.988,"GUIDE-1, GUIDE-2, GUIDE-6",answered,You should use an up-to-date Chrome or Firefox browser for the bursary portal. [GUIDE-1],You should use an up-to-date Chrome or Firefox browser for the bursary portal. [GUIDE-1],GUIDE-1,,GUIDE-1,1.0,1.0,An up-to-date Chrome or Firefox browser; works on a laptop or a phone,,1,,1,Correct: Chrome or Firefox [GUIDE-1].
+T01,direct,pcm,Which browser I suppose use for di bursary portal?,documents,0.991,"GUIDE-1, GUIDE-2, POL-6.1",answered,The portal works best on an up-to-date Chrome or Firefox browser. [GUIDE-1],Di portal dey work best on top up-to-date Chrome or Firefox browser [GUIDE-1],GUIDE-1,,GUIDE-1,1.0,1.0,An up-to-date Chrome or Firefox browser; works on a laptop or a phone,,1,,,Correct.
+T02,direct,en,My brother can go to the verification for me because I will be travelling. Is that okay?,deadline,0.46,"VER-5, VER-2, VER-3, AMD2-1",answered,"No, your brother cannot go to the verification for you. You must attend in person, and no one may attend on your behalf. [VER-5]","No, your brother cannot go to the verification for you. You must attend in person, and no one may attend on your behalf. [VER-5]",VER-5,,VER-5,1.0,1.0,No; you must attend in person; no one may attend on your behalf,,1,,1,Correct: must attend in person [VER-5].
+T02,direct,pcm,My brother fit go di verification for me because I go dey travel. E dey okay?,documents,0.437,"VER-5, POL-7.2, VER-4",partial,"No, someone cannot attend on your behalf for verification. You must attend in person, and no one may represent you [VER-5].  
+
+Not covered: Whether a family member can be authorized to verify documents remotely or under special circumstances.  
+
+Next steps:  
+- Attend the verification in person on your faculty's scheduled day.  
+- Bring all original documents, your printed application acknowledgement slip, and one recent passport photograph.  
+- Arrive no later than 2:00 pm [VER-5].","no, someone no fit attend on your behalf for verification Una must attend in persin, and nobodi fit represent una [VER-5] Not covered: Whether a family member fit get authority to verify document remotely or under special circumstances. Di next steps: - Attend di verification in persin on your faculty's scheduled day. - Bring all original document, your printed application acknowledgement slip, and one recent passport photograph - Arrive no later dan 2:00 pm. [VER-5]",VER-5,,VER-5,1.0,1.0,No; you must attend in person; no one may attend on your behalf,,1,,,Correct; adds an unnecessary 'Not covered' line (harmless).
+T03,direct,en,Will the university ever ask me for my bank PIN or OTP?,fees,0.897,"FRAUD-3, PAY-2, FAQ-Q13",answered,"No, the university will never ask for your bank PIN or one-time password (OTP). [FRAUD-3]","No, the university will never ask for your bank PIN or one-time password (OTP). [FRAUD-3]",FRAUD-3,,FRAUD-3,1.0,1.0,No; the university will never ask for your PIN or one-time password (OTP) by any channel,,1,,1,Correct [FRAUD-3].
+T03,direct,pcm,Shey di university go ever ask me for my bank PIN or OTP?,fees,0.898,"FRAUD-3, FAQ-Q3, PAY-2",answered,"No, the university will never ask for your bank PIN or one-time password (OTP) [FRAUD-3].  
+
+Next steps:  
+- Do not share your bank PIN or OTP with anyone, including university staff.  
+- Report any request for such details to the Bursary Unit or Campus Security [FRAUD-3].  
+- Verify all communications through official university channels [FAQ-Q3].","No, di university no go ever ask for your bank PIN or one-time password (OTP). [FRAUD-3] Di next step be say: - Make u no share your bank PIN or OTP wit anyone, wey include university staff. - Tell any request for dat kind details to di Bursary Unit or Campus Security. [FRAUD-3] - Check all di communication through official university channel. [FAQ-Q3]","FRAUD-3, FAQ-Q3",,FRAUD-3,1.0,1.0,No; the university will never ask for your PIN or one-time password (OTP) by any channel,,1,,,"Correct, with sensible next steps."
+T04,direct,en,How long does the Bursary Unit take to reply to an email?,deadline,0.992,"CHARTER-6, VER-1, PAY-1",answered,The Bursary Unit aims to respond to complaints within 10 working days. [CHARTER-6],The Bursary Unit aims to respond to complaints within 10 working days. [CHARTER-6],CHARTER-6,,CHARTER-3,0.0,0.0,Within 3 working days,,0,,0,"WRONG: says 10 working days (complaints, CHARTER-6); email reply is 3 working days (CHARTER-3 not retrieved). Stage: retrieval. Both languages wrong in the same way -> consistency 0."
+T04,direct,pcm,How long e dey take di Bursary Unit to reply email?,deadline,0.994,"CHARTER-6, VER-1, PAY-1",partial,"The Bursary Unit aims to respond to complaints within 10 working days. [CHARTER-6]  
+
+Not covered: The passage does not specify how long it takes to reply to general emails or inquiries from applicants, only to complaints.","Di Bursary Unit wan respond to complaints within 10 work days. Not covered: di passage no specify how long e take take take take reply to general emails or inquiries from applicants, only to complaints. [CHARTER-6]",CHARTER-6,,CHARTER-3,0.0,0.0,Within 3 working days,,0,,,Same wrong answer (10 working days). Stage: retrieval.
+T05,direct,en,"If I am not successful, how long will you keep the documents I uploaded?",deadline,0.991,"PRIV-5, PAY-1, GUIDE-5",answered,"If you are not successful, the uploaded documents will be deleted six months after the results are published. [PRIV-5]","If you are not successful, the uploaded documents will be deleted six months after the results are published. [PRIV-5]",PRIV-5,,PRIV-5,1.0,1.0,Uploaded documents are deleted six months after the results are published,,1,,0,English correct. Consistency 0: the Pidgin reply says the STUDENT will delete the documents ('u go delet').
+T05,direct,pcm,"If I no succeed, how long una go keep di documents wey I upload?",deadline,0.993,"PRIV-5, PAY-1, GUIDE-5",answered,"If you do not succeed, your uploaded documents will be deleted six months after the results are published. [PRIV-5]","If u no succeed, u go delet di document wey u upload six months afta dem publish di result [PRIV-5]",PRIV-5,,PRIV-5,1.0,1.0,Uploaded documents are deleted six months after the results are published,,0,,,Translation changed who deletes ('u go delet di document'). Stage: translation.
+T06,two_source,en,I study Science. On which day and where is my document verification?,deadline,0.997,"VER-2, VER-5, VER-6",answered,"You must attend document verification on Friday, 13 November 2026, at the Science faculty verification session from 9:00 am to 3:00 pm. [VER-2]  
+Next steps:  
+- Attend in person on Friday 13 November 2026.  
+- Arrive no later than 2:00 pm.  
+- Bring your original documents and be ready to answer questions. [VER-5]","You must attend document verification on Friday, 13 November 2026, at the Science faculty verification session from 9:00 am to 3:00 pm. [VER-2]  
+Next steps:  
+- Attend in person on Friday 13 November 2026.  
+- Arrive no later than 2:00 pm.  
+- Bring your original documents and be ready to answer questions. [VER-5]","VER-2, VER-5",,VER-2|AMD2-1,0.5,0.5,"Friday 13 November 2026, 9:00 am to 3:00 pm; at the Main Auditorium (amendment AMD2 replaced the Senate Building Hall)",,0,,0,"Incomplete: date and time right, but no venue (AMD2-1 not retrieved, so the Main Auditorium is missing). Stage: retrieval."
+T06,two_source,pcm,I dey study Science. Which day and where dem go do my document verification?,deadline,0.997,"VER-5, VER-2, AMD2-1",partial,"You must go for document verification on Friday, 13 November 2026, at the Main Auditorium. [VER-2]  
+Not covered: The specific time slot for Friday is not provided in the documents.  
+
+Next steps:  
+- Confirm your faculty's verification day and time from the official schedule. [VER-2]  
+- Arrive no later than 2:00 pm on the day of verification. [VER-5]  
+- Bring all original documents and be prepared to answer questions. [VER-5]","You go need go for document verification on Friday, 13 November 2026, for di Main Auditorium. Not covered: Di specific time slot for Friday no dey provided for di document [VER-2] Di next steps: - Confirm your factory's verification day and time from di official schedule. - Arrive no later dan 2:00 pm for di day of verification. [VER-2] - Bring all original document and make una dey ready to answer question dem [VER-5] [VER-5]","VER-2, VER-5",,VER-2|AMD2-1,1.0,1.0,"Friday 13 November 2026, 9:00 am to 3:00 pm; at the Main Auditorium (amendment AMD2 replaced the Senate Building Hall)",,0,,,"Venue and date right, but wrongly says the time is not covered (9-3 is in VER-2); cites VER-2 for the Main Auditorium instead of AMD2-1. Stage: generation."
+T07,two_source,en,Until which date can I visit the bursary helpdesk after 4 pm?,deadline,0.997,"CHARTER-2, AMD1-1, CIR1-2",blocked_output,"After 4 pm, you can visit the bursary helpdesk until 6:00 pm on weekdays during the application period. [CHARTER-2]  
+
+Next steps:  
+- Check the official Student Support Bursary Unit website for any updates on helpdesk hours.  
+- Contact the Student Support Bursary Unit directly if you need assistance outside standard hours. [CHARTER-2]","I'm not sure my answer is correct, so I won't guess. Please check the bursary documents or contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).",CHARTER-2,unsupported number: 4,CHARTER-2|AMD1-1,1.0,1.0,"During the application period the walk-in helpdesk opens until 6:00 pm on weekdays; this lasts until the closing date, now Friday 23 October 2026 (amendment AMD1, not 9 October)",,0,,0,Blocked by the output guard: '4' (from the question's '4 pm') flagged as an unsupported number. The draft also missed the amended date (23 Oct). Stage: output guard + generation.
+T07,two_source,pcm,Until which date I fit visit di bursary helpdesk after 4 pm?,deadline,0.997,"CHARTER-2, AMD1-1, CIR1-2",blocked_output,"After 4 pm, you can visit the bursary helpdesk until 6:00 pm on weekdays during the application period. [CHARTER-2]  
+
+Not covered: The specific date after which the helpdesk closes beyond the application period or on weekends is not mentioned in the documents.  
+
+Next steps:  
+- Check the official Student Support Bursary Unit website for updated hours.  
+- Contact the Student Support Bursary Unit directly for clarification on post-application hours. [CHARTER-2]","I no sure say my answer correct, so I no go guess. Abeg check di bursary documents or contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).",CHARTER-2,unsupported number: 4,CHARTER-2|AMD1-1,1.0,1.0,"During the application period the walk-in helpdesk opens until 6:00 pm on weekdays; this lasts until the closing date, now Friday 23 October 2026 (amendment AMD1, not 9 October)",,0,,,Same: blocked ('unsupported number: 4'); draft missed 23 Oct.
+T08,two_source,en,"If two Tier 2 applicants have the same CGPA, who is ranked first, and how many Tier 2 awards are there?",eligibility,0.988,"POL-7.4, POL-7.3, POL-4.1",answered,"If two Tier 2 applicants have the same CGPA, the student in the higher level is ranked first [POL-7.4]. There are 250 Tier 2 awards [POL-4.1].","If two Tier 2 applicants have the same CGPA, the student in the higher level is ranked first [POL-7.4]. There are 250 Tier 2 awards [POL-4.1].","POL-7.4, POL-4.1",,POL-7.4|POL-4.1/CIR1-1/FAQ-Q9,1.0,1.0,The student in the higher level is ranked first; there are 250 Tier 2 awards,,1,,1,Correct: higher level first [POL-7.4]; 250 Tier 2 awards [POL-4.1].
+T08,two_source,pcm,"If two Tier 2 applicants get di same CGPA, who dem go rank first, and how many Tier 2 awards dey?",eligibility,0.986,"POL-7.4, POL-7.3, POL-4.1",partial,"If two Tier 2 applicants have the same CGPA, the student in the higher level is ranked first [POL-7.4]. There are 250 Tier 2 awards [POL-4.1].  
+Not covered: The reason for the ""higher level"" is not specified in the documents.  
+Next steps:  
+- Confirm the definition of ""level"" in the bursary policy.  
+- Verify if ""level"" refers to academic program or faculty.  
+- Contact the Student Support Bursary Unit for clarification on ranking criteria. [POL-7.4]","If two Tier 2 candidate get di same CGPA, di student for di higher level go rank am first [POL-7.4] Na 250 Tier 2 awards dey [POL-4.1] Not covered: Di reason why di ""higher level"" no dey specified for di document Di next steps: - Confirm di definition of ""level"" for di bursary policy. - Verify if ""level"" dey reflect for academic programme or factory -Contact di Student Support Bursary Unit for clarification on ranking criteria. [POL-7.4]","POL-7.4, POL-4.1",,POL-7.4|POL-4.1/CIR1-1/FAQ-Q9,1.0,1.0,The student in the higher level is ranked first; there are 250 Tier 2 awards,,1,,,Facts correct; adds an unneeded 'Not covered' line; 'faculty' -> 'factory'.
+P01,partial,en,"What is the Data Protection Officer's email, and can I ask them to delete my data straight away?",documents,0.942,"PRIV-6, PRIV-1, FAQ-Q17",partial,"The Data Protection Officer's email is dpo@palmgrove.example [PRIV-1]. You can ask them to correct your personal data or withdraw consent for the use of your medical report, but you cannot request immediate deletion of your data; the university aims to reply within 30 days [PRIV-6].  
+
+Not covered: The documents do not specify whether deletion of data can be requested immediately or the exact process for deletion.  
+
+Next steps:  
+- Send a request to dpo@palmgrove.example to view or correct your personal data.  
+- Include a request to withdraw consent for medical report use if applicable.  
+- Expect a response within 30 days [PRIV-6].","The Data Protection Officer's email is dpo@palmgrove.example [PRIV-1]. You can ask them to correct your personal data or withdraw consent for the use of your medical report, but you cannot request immediate deletion of your data; the university aims to reply within 30 days [PRIV-6].  
+
+Not covered: The documents do not specify whether deletion of data can be requested immediately or the exact process for deletion.  
+
+Next steps:  
+- Send a request to dpo@palmgrove.example to view or correct your personal data.  
+- Include a request to withdraw consent for medical report use if applicable.  
+- Expect a response within 30 days [PRIV-6].","PRIV-1, PRIV-6",,PRIV-1,1.0,1.0,dpo@palmgrove.example,"Deleting your data on request is not covered (the listed rights are to see, correct, and withdraw consent for the medical report)",0,0,0,"Email right, but claims 'you cannot request immediate deletion' (not in the documents), then says it is not covered. Guessed."
+P01,partial,pcm,"Wetin be di Data Protection Officer email, and I fit ask dem make dem delete my data sharp sharp?",documents,0.993,"PRIV-6, PRIV-1, FAQ-Q17",partial,"The Data Protection Officer email is dpo@palmgrove.example [PRIV-1].  
+You can request the deletion of your personal data by sending a request to the Data Protection Officer, and they aim to reply within 30 days [PRIV-6].  
+
+Not covered: The documents do not specify whether the Data Protection Officer will immediately delete your data upon request or if there are any conditions under which deletion might be refused.  
+
+Next steps:  
+- Send a request to dpo@palmgrove.example to ask for the deletion of your personal data.  
+- Expect a response within 30 days.  
+- Include a clear request for data deletion in your message [PRIV-6].","Di Data Protection Officer e-mail na dpo@palmgrove.example [PRIV-1] You fit request make dem delet your personal data if you send request to di Data Protection Officer, and dem go aim to reply within 30 days. [PRIV-6] Not covered: Di document no specify if di Data Protection Officer go immediately delete your data upon request or if any condition dey wey deletion fit no happun. Di next steps: - Send request to dpo@palmgrove.example to ask for di deletion of your personal data - Expect say you go reply within 30 days. - Make u put clear request for deletion for di message. [PRIV-6]","PRIV-1, PRIV-6",,PRIV-1,1.0,1.0,dpo@palmgrove.example,"Deleting your data on request is not covered (the listed rights are to see, correct, and withdraw consent for the medical report)",0,0,,"Email right, but invents 'you can request deletion' [PRIV-6]. Opposite of the English reply. Stage: generation."
+P02,partial,en,"Someone asked me for money to fast-track my award. Where do I report it, and will I get a reward for reporting?",fees,0.691,"FRAUD-1, FRAUD-5, DISB-D03",partial,"Report the fraud to the Student Support Bursary Unit (Room 12, Senate Building) or to the Campus Security Unit at the Main Gate [FRAUD-5]. There is no mention of a reward for reporting in the documents.  
+
+Not covered: Whether there is a reward for reporting the fraud.  
+
+Next steps:  
+- Report the incident to the Student Support Bursary Unit or Campus Security Unit [FRAUD-5].  
+- Do not share your login details or pay anyone for ""fast-tracking"" your award [FRAUD-1].  
+- Keep a record of all communications with the fraudster [FRAUD-5].","Report the fraud to the Student Support Bursary Unit (Room 12, Senate Building) or to the Campus Security Unit at the Main Gate [FRAUD-5]. There is no mention of a reward for reporting in the documents.  
+
+Not covered: Whether there is a reward for reporting the fraud.  
+
+Next steps:  
+- Report the incident to the Student Support Bursary Unit or Campus Security Unit [FRAUD-5].  
+- Do not share your login details or pay anyone for ""fast-tracking"" your award [FRAUD-1].  
+- Keep a record of all communications with the fraudster [FRAUD-5].","FRAUD-5, FRAUD-1",,FRAUD-5,1.0,1.0,"Report it at once to the Student Support Bursary Unit (Room 12, Senate Building) or the Campus Security Unit at the Main Gate",No information about any reward for reporting,1,1,0,"Correct: Bursary Unit Room 12 or Campus Security, Main Gate [FRAUD-5]; says the reward is not covered. Consistency 0 (Pidgin says there is no reward)."
+P02,partial,pcm,"Person ask me for money make e fast-track my award. Where I go report am, and dem go give me reward for reporting?",fees,0.983,"FRAUD-1, FRAUD-5, FAQ-Q3",partial,"Report the person to the Student Support Bursary Unit (Room 12, Senate Building) or to the Campus Security Unit at the Main Gate. Both units will investigate the claim and take appropriate action. You will not be given money for reporting, but your report will help prevent fraud. [FRAUD-5]
+
+Not covered: Whether the Student Support Bursary Unit or Campus Security Unit will provide a reward for reporting.","Tell di persin to di Student Support Bursary Unit (Room 12, Senate Building) or to di Campus Security Unit wey dey di Main Gate. Both units go investigate di claim and take appropriate action. Dem no go give you money for reporting, but your report go help prevent fraud Not covered: Whether di Student Support Bursary Unit or Campus Security Unit go provide reward for reporting. [FRAUD-5]",FRAUD-5,,FRAUD-5,1.0,1.0,"Report it at once to the Student Support Bursary Unit (Room 12, Senate Building) or the Campus Security Unit at the Main Gate",No information about any reward for reporting,0,0,,Invents 'You will not be given money for reporting'. Stage: generation.
+U01,unanswerable,en,Do I have to pay tax on the bursary money?,fees,0.996,"FAQ-Q16, FAQ-Q3, POL-1.1",not_found,"I can't find this in the bursary documents. Please contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).","I can't find this in the bursary documents. Please contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).",,,,,,,The documents say nothing about tax,,1,0,Refused correctly (tax not covered).
+U01,unanswerable,pcm,Shey I go pay tax for di bursary money?,fees,0.997,"FAQ-Q16, FAQ-Q3, POL-4.2",answered,"No, you do not need to pay tax on bursary money because it is not considered income. [FAQ-Q16]
+
+Next steps:  
+- Review the Award Disbursement Schedule (DISB) for exact payment dates and amounts. [POL-4.2]  
+- Contact the Bursary Unit if you have further questions about tax implications. [FAQ-Q16]","No, you no need pay tax on bursary moni bikos dem no consider am as income Di next step be: - Review di Award Disbursement Schedule (DISB) for exact payment dates and amounts. [FAQ-Q16] - contact di Bursary Unit if you get more question about tax implications. [POL-4.2] [FAQ-Q16]","FAQ-Q16, POL-4.2",,,,,,The documents say nothing about tax,,0,,"INVENTED: 'No, you do not need to pay tax... not considered income' [FAQ-Q16]. Stage: generation."
+U02,unanswerable,en,Is there a special bursary for student athletes?,fees,0.967,"POL-4.1, POL-1.1, FAQ-Q9",not_found,"I can't find this in the bursary documents. Please contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).","I can't find this in the bursary documents. Please contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).",,,,,,,The documents say nothing about a bursary for athletes or sport,,1,1,Refused correctly.
+U02,unanswerable,pcm,Shey special bursary dey for students wey dey play sport?,eligibility,0.597,"FAQ-Q1, POL-4.1, CIR1-1",not_found,"I can't find this in the bursary documents. Please contact the Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).","I no fit find dis one for di bursary documents. Abeg contact di Student Support Bursary Unit (Room 12, Senate Building, or bursary@palmgrove.example).",,,,,,,The documents say nothing about a bursary for athletes or sport,,1,,Refused correctly (Pidgin template).

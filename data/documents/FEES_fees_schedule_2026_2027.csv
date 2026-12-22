@@ -1,0 +1,21 @@
+row_id,category,item,applies_to,amount_ngn,due_date,notes
+F01,Tuition,Tuition fee,Faculty of Arts (returning students),120000,2026-09-30,Per session
+F02,Tuition,Tuition fee,Faculty of Social Sciences (returning students),130000,2026-09-30,Per session
+F03,Tuition,Tuition fee,Faculty of Science (returning students),145000,2026-09-30,Per session
+F04,Tuition,Tuition fee,Faculty of Law (returning students),155000,2026-09-30,Per session
+F05,Tuition,Tuition fee,Faculty of Engineering (returning students),165000,2026-09-30,Per session
+F06,Tuition,Tuition fee,College of Medicine (returning students),210000,2026-09-30,Per session
+F07,Compulsory charges,ICT and portal fee,All students,10000,2026-09-30,Per session
+F08,Compulsory charges,Health services fee,All students,8000,2026-09-30,Per session
+F09,Compulsory charges,Library fee,All students,5000,2026-09-30,Per session
+F10,Compulsory charges,Sports and recreation fee,All students,3000,2026-09-30,Per session
+F11,Compulsory charges,Laboratory fee,"Faculties of Science and Engineering, College of Medicine",12000,2026-09-30,Per session
+F12,New students,Acceptance fee,100 level and direct entry students,30000,2026-09-15,Paid once on admission
+F13,New students,Student ID card (first issue),100 level and direct entry students,2500,2026-09-30,Paid once
+F14,Other charges,Late registration fee,Students who complete registration after 30 September 2026,15000,,Charged in addition to tuition
+F15,Other charges,Replacement student ID card,All students,5000,,Paid at the Student Support Bursary Unit before a new card is printed
+F16,Other charges,Change of course fee,Students approved to change programme,7500,,Paid once
+F17,Other charges,Academic transcript,All students and graduates,10000,,Per copy
+F18,Accommodation,Hostel - standard room (4 students per room),Students allocated a hostel bed,60000,2026-09-30,Per session
+F19,Accommodation,Hostel - premium room (2 students per room),Students allocated a hostel bed,95000,2026-09-30,Per session
+F20,Bursary,Student Support Bursary application fee,All applicants,0,,No fee is charged to apply for the Student Support Bursary

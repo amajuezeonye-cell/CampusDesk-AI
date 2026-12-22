@@ -1,0 +1,257 @@
+row_id,family_id,intent,lang,variant,style,text,source,batch
+1,DL01,deadline,en,original,direct,When is the closing date for the bursary application?,written,main
+2,DL01,deadline,en,paraphrase,indirect,Is the bursary portal still open?,written,main
+3,DL01,deadline,pcm,original,direct,Wen be di closin date for di bursary application?,mt_as_is,main
+4,DL01,deadline,pcm,paraphrase,indirect,Shey di bursary portal still dey open?,mt_as_is,main
+5,DL02,deadline,en,original,direct,Has the application deadline been extended?,written,main
+6,DL02,deadline,en,paraphrase,indirect,Did the bursary office give us more time to apply?,written,main
+7,DL02,deadline,pcm,original,direct,Shey dem extend di application deadline?,mt_as_is,main
+8,DL02,deadline,pcm,paraphrase,indirect,Shey di bursary office give us more time to apply?,mt_as_is,main
+9,DL03,deadline,en,original,direct,Can I still apply on 20 October?,written,main
+10,DL03,deadline,en,paraphrase,direct,Is it too late to submit my application on 20 October?,written,main
+11,DL03,deadline,pcm,original,direct,Shey I fit still apply for 20 october?,mt_as_is,main
+12,DL03,deadline,pcm,paraphrase,direct,Shey e too late to submit my application for 20 october?,mt_as_is,main
+13,DL04,deadline,en,original,direct,When will shortlisted students be contacted?,written,main
+14,DL04,deadline,en,paraphrase,direct,By what date will I know if I have been shortlisted?,written,main
+15,DL04,deadline,pcm,original,direct,Which time dem go contact student wey dey shortlist?,mt_as_is,main
+16,DL04,deadline,pcm,paraphrase,direct,By which date I go sabi if dey don dey shortlist me?,mt_as_is,main
+17,DL05,deadline,en,original,direct,What are the dates for document verification?,written,main
+18,DL05,deadline,en,paraphrase,direct,When do I need to show up for verification?,written,main
+19,DL05,deadline,pcm,original,direct,Na wetin be di dates for document verification?,mt_as_is,main
+20,DL05,deadline,pcm,paraphrase,direct,wen I go need show up for verification?,mt_human_fixed,main
+21,DL06,deadline,en,original,direct,When will the bursary results come out?,written,main
+22,DL06,deadline,en,paraphrase,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,written,main
+23,DL06,deadline,pcm,original,direct,Wen di bursary result go kom out?,mt_as_is,main
+24,DL06,deadline,pcm,paraphrase,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,mt_as_is,main
+25,DL07,deadline,en,original,direct,How many days do I have to accept the award?,written,main
+26,DL07,deadline,en,paraphrase,direct,What is the deadline for accepting my award after the results?,written,main
+27,DL07,deadline,pcm,original,direct,How many days I go take accept di award?,mt_human_fixed,main
+28,DL07,deadline,pcm,paraphrase,direct,Wetin be di deadline for accepting my award afta di result?,mt_as_is,main
+29,DL08,deadline,en,original,direct,When will the award money enter my account?,written,main
+30,DL08,deadline,en,paraphrase,indirect,I got the award but nothing has entered my account yet. Should it be there by now?,written,main
+31,DL08,deadline,pcm,original,direct,wen di award moni go enter my account?,mt_as_is,main
+32,DL08,deadline,pcm,paraphrase,indirect,I get di award but nothing don enter my account yet. Should e be there by now?,mt_as_is,main
+33,DL09,deadline,en,original,direct,When does the bursary application portal open?,written,extra
+34,DL09,deadline,en,paraphrase,direct,On what date can I start applying for the bursary?,written,extra
+35,DL09,deadline,pcm,original,direct,wen di bursary application portal dey open?,mt_as_is,extra
+36,DL09,deadline,pcm,paraphrase,direct,On which date I fit start dey apply for di bursary?,mt_as_is,extra
+37,DL10,deadline,en,original,direct,What time on the closing day does the portal shut?,written,extra
+38,DL10,deadline,en,paraphrase,indirect,"If I submit at 6 pm on the final day, will my form still go through?",written,extra
+39,DL10,deadline,pcm,original,direct,Which time for di closing day di portal shut?,mt_as_is,extra
+40,DL10,deadline,pcm,paraphrase,indirect,"If I submit for 6 pm for di final day, my form go still go through?",mt_as_is,extra
+41,DL11,deadline,en,original,direct,Until when can I edit my submitted application?,written,extra
+42,DL11,deadline,en,paraphrase,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,written,extra
+43,DL11,deadline,pcm,original,direct,Until wen I fit edit my application wey dem submit?,mt_as_is,extra
+44,DL11,deadline,pcm,paraphrase,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,mt_as_is,extra
+45,DL12,deadline,en,original,direct,When will the first instalment be paid?,written,extra
+46,DL12,deadline,en,paraphrase,direct,By what date should the first part of the award be in my account?,written,extra
+47,DL12,deadline,pcm,original,direct,wen dem go pay di first installment?,mt_as_is,extra
+48,DL12,deadline,pcm,paraphrase,direct,By which date di first part of di award suppose dey my account?,mt_human_fixed,extra
+49,DL13,deadline,en,original,direct,When will the second instalment be paid?,written,extra
+50,DL13,deadline,en,paraphrase,indirect,Will the rest of my bursary money come before the session ends?,written,extra
+51,DL13,deadline,pcm,original,direct,wen dem go pay di second installment?,mt_as_is,extra
+52,DL13,deadline,pcm,paraphrase,indirect,Shey di rest of my bursary moni go kom before di session end?,mt_as_is,extra
+53,DL14,deadline,en,original,direct,What day is verification for Engineering students?,written,extra
+54,DL14,deadline,en,paraphrase,direct,When is the Faculty of Engineering scheduled for verification?,written,extra
+55,DL14,deadline,pcm,original,direct,which day be verification for Engineering student,mt_as_is,extra
+56,DL14,deadline,pcm,paraphrase,direct,wen dey di Faculty of Engineering plan to verify?,mt_as_is,extra
+57,DL15,deadline,en,original,direct,What time should I arrive for verification?,written,extra
+58,DL15,deadline,en,paraphrase,indirect,Will they still attend to me if I reach the verification hall at 2:30 pm?,written,extra
+59,DL15,deadline,pcm,original,direct,which time I suppose arrive for verification?,mt_as_is,extra
+60,DL15,deadline,pcm,paraphrase,indirect,Dem go still attend me if I reach di verification hall for 2:30 pm?,mt_as_is,extra
+61,DL16,deadline,en,original,direct,When is the next corrections payment run?,written,extra
+62,DL16,deadline,en,paraphrase,direct,On what day are failed payments paid again?,written,extra
+63,DL16,deadline,pcm,original,direct,Wen dem go do di next correction payment?,mt_as_is,extra
+64,DL16,deadline,pcm,paraphrase,direct,Which day dem dey pay failed payments again?,mt_human_fixed,extra
+65,DC01,documents,en,original,direct,What documents do I need to apply for the bursary?,written,main
+66,DC01,documents,en,paraphrase,indirect,What should I have ready before I start the online form?,written,main
+67,DC01,documents,pcm,original,direct,which document I need to apply for di bursary?,mt_as_is,main
+68,DC01,documents,pcm,paraphrase,indirect,Wetin I suppose prepare befor I start di online form?,mt_as_is,main
+69,DC02,documents,en,original,direct,Do I need to upload my school fee receipt?,written,main
+70,DC02,documents,en,paraphrase,direct,Is the fee receipt one of the required documents?,written,main
+71,DC02,documents,pcm,original,direct,Shey I need upload my school fee receipt?,mt_as_is,main
+72,DC02,documents,pcm,paraphrase,direct,Shey di fee receipt dey among di document wey we need?,mt_human_fixed,main
+73,DC03,documents,en,original,direct,What extra documents does a Tier 1 applicant need?,written,main
+74,DC03,documents,en,paraphrase,direct,Which additional papers are required for the Hardship Award?,written,main
+75,DC03,documents,pcm,original,direct,Wetin be di extra document wey Tier 1 applicationant need?,mt_as_is,main
+76,DC03,documents,pcm,paraphrase,direct,which additional papers dem need for di Hardship Award?,mt_as_is,main
+77,DC04,documents,en,original,direct,Do I need a recommendation letter from my Head of Department?,written,main
+78,DC04,documents,en,paraphrase,indirect,Must I get a letter from my HOD before I apply?,written,main
+79,DC04,documents,pcm,original,direct,Shey I go need recommendation letter from my Head of Department?,mt_human_fixed,main
+80,DC04,documents,pcm,paraphrase,indirect,Shey make I get letter from HOD before I apply?,mt_as_is,main
+81,DC05,documents,en,original,direct,What should I bring to the verification exercise?,written,main
+82,DC05,documents,en,paraphrase,direct,Do I need the original copies of my documents for verification?,written,main
+83,DC05,documents,pcm,original,direct,Wetin I suppose bring to di verification exercise?,mt_as_is,main
+84,DC05,documents,pcm,paraphrase,direct,Shey I need di original copies of my document wey I go use verification?,mt_as_is,main
+85,DC06,documents,en,original,direct,What file format should my uploaded documents be in?,written,main
+86,DC06,documents,en,paraphrase,direct,"Can I upload my documents as JPG, and how big can each file be?",written,main
+87,DC06,documents,pcm,original,direct,Which file format I suppose get for document dem wey I upload?,mt_as_is,main
+88,DC06,documents,pcm,paraphrase,direct,"I fit upload my document as JPG, and how big each file fit be?",mt_as_is,main
+89,DC07,documents,en,original,direct,I lost my student ID card. What can I attach instead?,written,main
+90,DC07,documents,en,paraphrase,indirect,My ID card is missing. What will the office accept in its place?,written,main
+91,DC07,documents,pcm,original,direct,I lose my student ID card. Wetin I fit attach instead,mt_as_is,main
+92,DC07,documents,pcm,paraphrase,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,mt_as_is,main
+93,DC08,documents,en,original,direct,What do I need to bring to change my bank details?,written,main
+94,DC08,documents,en,paraphrase,indirect,I opened a new bank account. What proof do I need to switch my award to it?,written,main
+95,DC08,documents,pcm,original,direct,wetin I need make I change my bank details,mt_as_is,main
+96,DC08,documents,pcm,paraphrase,indirect,I open new bank account. Wetin be di proof wey I need to switch my award to am?,mt_human_fixed,main
+97,DC09,documents,en,original,direct,What extra document does a student with a disability need?,written,extra
+98,DC09,documents,en,paraphrase,direct,Which document should I submit to show my disability?,written,extra
+99,DC09,documents,pcm,original,direct,which extra document student wey get disability need,mt_as_is,extra
+100,DC09,documents,pcm,paraphrase,direct,Which document I go submit to show say I get disability?,mt_human_fixed,extra
+101,DC10,documents,en,original,direct,What documents prove my sponsor's income for Tier 1?,written,extra
+102,DC10,documents,en,paraphrase,indirect,My father is a farmer with no payslip. How do I show his earnings for the Hardship Award?,written,extra
+103,DC10,documents,pcm,original,direct,Which document show say my sponsor's income for Tier 1,mt_as_is,extra
+104,DC10,documents,pcm,paraphrase,indirect,my Papa na farmer wey no get pay. How I dey show hin earnings for di Hardship Award,mt_as_is,extra
+105,DC11,documents,en,original,direct,My father died. Which document can I use instead of the income letter?,written,extra
+106,DC11,documents,en,paraphrase,indirect,My sponsor passed away last year. What proof will the panel accept?,written,extra
+107,DC11,documents,pcm,original,direct,My papa don die. Which document I fit use instead of di income letter?,mt_human_fixed,extra
+108,DC11,documents,pcm,paraphrase,indirect,My sponsor die last year. Wetin di panel go accept as proof?,mt_human_fixed,extra
+109,DC12,documents,en,original,direct,How should I name my uploaded files?,written,extra
+110,DC12,documents,en,paraphrase,direct,What file name format should I use for my documents?,written,extra
+111,DC12,documents,pcm,original,direct,How I go take name my uploaded files?,mt_as_is,extra
+112,DC12,documents,pcm,paraphrase,direct,Which file name format I go use for my document?,mt_as_is,extra
+113,DC13,documents,en,original,direct,Do I need to bring a passport photograph to verification?,written,extra
+114,DC13,documents,en,paraphrase,direct,Is a passport photo among the documents for verification?,written,extra
+115,DC13,documents,pcm,original,direct,Shey make I bring passport photo to verification?,mt_as_is,extra
+116,DC13,documents,pcm,paraphrase,direct,Shey na passport foto among di document wey dem go use verification?,mt_as_is,extra
+117,DC14,documents,en,original,direct,Do I need to bring my acknowledgement slip to verification?,written,extra
+118,DC14,documents,en,paraphrase,indirect,Should I print the slip the portal gave me after I submitted?,written,extra
+119,DC14,documents,pcm,original,direct,Shey I need to carry my acknowledgement slip to verification?,mt_as_is,extra
+120,DC14,documents,pcm,paraphrase,indirect,Shey make I print di slip di portal give me afta I submit am?,mt_as_is,extra
+121,DC15,documents,en,original,direct,Do I need my course registration form for the bursary application?,written,extra
+122,DC15,documents,en,paraphrase,direct,Is the course registration form a required document?,written,extra
+123,DC15,documents,pcm,original,direct,Shey I go need my course registration form make i for complete di bursary application?,mt_human_fixed,extra
+124,DC15,documents,pcm,paraphrase,direct,Shey di course registration form na required document?,mt_as_is,extra
+125,DC16,documents,en,original,direct,Must I upload new documents if I switch from Tier 2 to Tier 1?,written,extra
+126,DC16,documents,en,paraphrase,indirect,I changed my mind and moved to the Hardship Award. What else must I add to my form?,written,extra
+127,DC16,documents,pcm,original,direct,Shey make I upload new document if I switch from Tier 2 to Tier 1,mt_as_is,extra
+128,DC16,documents,pcm,paraphrase,indirect,I change my mind kom move to di Hardship Award. Wetin oda I need join for my form?,mt_as_is,extra
+129,EL01,eligibility,en,original,direct,Who is allowed to apply for the bursary?,written,main
+130,EL01,eligibility,en,paraphrase,indirect,Is the bursary open to every student?,written,main
+131,EL01,eligibility,pcm,original,direct,Who dem go fit apply for di bursary?,mt_as_is,main
+132,EL01,eligibility,pcm,paraphrase,indirect,Shey di bursary dey open to Evri student?,mt_as_is,main
+133,EL02,eligibility,en,original,direct,Can a 100 level student apply?,written,main
+134,EL02,eligibility,en,paraphrase,indirect,I just got admitted this session. Is the bursary for me too?,written,main
+135,EL02,eligibility,pcm,original,direct,100 level student fit apply?,mt_as_is,main
+136,EL02,eligibility,pcm,paraphrase,indirect,Dem just admit me dis session. Shey di bursary dey for me too?,mt_human_fixed,main
+137,EL03,eligibility,en,original,direct,What is the minimum CGPA to apply?,written,main
+138,EL03,eligibility,en,paraphrase,direct,My CGPA is 2.4. Do I meet the requirement?,written,main
+139,EL03,eligibility,pcm,original,direct,Wetin be di minimum CGPA wey dem go apply?,mt_as_is,main
+140,EL03,eligibility,pcm,paraphrase,direct,My CGPA na 2.4. Do I meet di requirement?,mt_as_is,main
+141,EL04,eligibility,en,original,direct,I am a part-time student. Can I apply?,written,main
+142,EL04,eligibility,en,paraphrase,direct,Are part-time students eligible for the bursary?,written,main
+143,EL04,eligibility,pcm,original,direct,I be part-time student. shey i go fit apply?,mt_human_fixed,main
+144,EL04,eligibility,pcm,paraphrase,direct,Shey part-time student dey eligible for di bursary?,mt_as_is,main
+145,EL05,eligibility,en,original,direct,Can postgraduate students apply for this bursary?,written,main
+146,EL05,eligibility,en,paraphrase,direct,I'm doing my master's degree. Do I qualify?,written,main
+147,EL05,eligibility,pcm,original,direct,Can postgraduate student apply for dis bursary?,mt_as_is,main
+148,EL05,eligibility,pcm,paraphrase,direct,I dey do my master's degree. I go fit qualify?,mt_human_fixed,main
+149,EL06,eligibility,en,original,direct,I already have a full scholarship. Can I still apply?,written,main
+150,EL06,eligibility,en,paraphrase,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,written,main
+151,EL06,eligibility,pcm,original,direct,"I don get full scholarship, I fit still apply?",mt_as_is,main
+152,EL06,eligibility,pcm,paraphrase,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,mt_as_is,main
+153,EL07,eligibility,en,original,direct,What CGPA do I need to qualify for Tier 2?,written,main
+154,EL07,eligibility,en,paraphrase,direct,Can I get the Merit Support Award with a CGPA of 3.2?,written,main
+155,EL07,eligibility,pcm,original,direct,Wetin CGPA I need to qualify for Tier 2,mt_as_is,main
+156,EL07,eligibility,pcm,paraphrase,direct,I fit get di Merit Support Award wit CGPA of 3.2,mt_as_is,main
+157,EL08,eligibility,en,original,direct,Can I receive two bursary awards in the same session?,written,main
+158,EL08,eligibility,en,paraphrase,indirect,I applied for Tier 1. Can I also go for Tier 2 as a backup?,written,main
+159,EL08,eligibility,pcm,original,direct,Shey I fit receive two bursary awards for di same session?,mt_as_is,main
+160,EL08,eligibility,pcm,paraphrase,indirect,I apply for Tier 1. Can I go for Tier 2 as a backup?,mt_as_is,main
+161,EL09,eligibility,en,original,direct,Can international students apply for the bursary?,written,extra
+162,EL09,eligibility,en,paraphrase,direct,Are foreign students eligible for the Student Support Bursary?,written,extra
+163,EL09,eligibility,pcm,original,direct,Can international student apply for di bursary?,mt_as_is,extra
+164,EL09,eligibility,pcm,paraphrase,direct,Shey foreign student dey eligible for di Student Support Bursary?,mt_as_is,extra
+165,EL10,eligibility,en,original,direct,Can I apply if I haven't finished my course registration?,written,extra
+166,EL10,eligibility,en,paraphrase,indirect,My course registration is still pending. Is that a problem for my bursary application?,written,extra
+167,EL10,eligibility,pcm,original,direct,I fit apply if I neva finish my course registration?,mt_as_is,extra
+168,EL10,eligibility,pcm,paraphrase,indirect,My course registration still dey pending. na wahala for my bursary application?,mt_human_fixed,extra
+169,EL11,eligibility,en,original,direct,Can I apply if I have only paid my first semester fees?,written,extra
+170,EL11,eligibility,en,paraphrase,direct,Am I eligible if I paid half of my school fees?,written,extra
+171,EL11,eligibility,pcm,original,direct,I fit apply if I only pay my first semester fee?,mt_as_is,extra
+172,EL11,eligibility,pcm,paraphrase,direct,Shey I fit do am if I pay half of my school fee?,mt_as_is,extra
+173,EL12,eligibility,en,original,direct,Are sandwich and distance learning students allowed to apply?,written,extra
+174,EL12,eligibility,en,paraphrase,direct,Do distance learning students qualify for the bursary?,written,extra
+175,EL12,eligibility,pcm,original,direct,Shey sandwich and distance learning student fit apply?,mt_as_is,extra
+176,EL12,eligibility,pcm,paraphrase,direct,Do distance learning student qualify for di bursary?,mt_as_is,extra
+177,EL13,eligibility,en,original,direct,Can a student who is suspended apply for the bursary?,written,extra
+178,EL13,eligibility,en,paraphrase,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,written,extra
+179,EL13,eligibility,pcm,original,direct,Can a student wey dem suspend dey apply for di bursary?,mt_as_is,extra
+180,EL13,eligibility,pcm,paraphrase,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,mt_human_fixed,extra
+181,EL14,eligibility,en,original,direct,Do students from other states qualify for the bursary?,written,extra
+182,EL14,eligibility,en,paraphrase,indirect,I'm not from the state where the university is located. Does that matter for the bursary?,written,extra
+183,EL14,eligibility,pcm,original,direct,Do student from oda states qualify for di bursary?,mt_as_is,extra
+184,EL14,eligibility,pcm,paraphrase,indirect,I no kom from di state wia di university dey. Do dat mata for di bursary?,mt_as_is,extra
+185,EL15,eligibility,en,original,direct,Who gets priority for the Tier 1 Hardship Award?,written,extra
+186,EL15,eligibility,en,paraphrase,direct,Which students are considered first for Tier 1?,written,extra
+187,EL15,eligibility,pcm,original,direct,Who get priority for di Tier 1 Hardship Award?,mt_as_is,extra
+188,EL15,eligibility,pcm,paraphrase,direct,Which student dem consider as number one for Tier 1?,mt_as_is,extra
+189,EL16,eligibility,en,original,direct,Can a 500 level student apply?,written,extra
+190,EL16,eligibility,en,paraphrase,indirect,I'm in my final year of a five-year course. Can I still be considered?,written,extra
+191,EL16,eligibility,pcm,original,direct,Shey 500 level student fit apply?,mt_as_is,extra
+192,EL16,eligibility,pcm,paraphrase,indirect,I dey final year of five-year course. Dem fit still consider me?,mt_human_fixed,extra
+193,FE01,fees,en,original,direct,How much is the Tier 1 award?,written,main
+194,FE01,fees,en,paraphrase,indirect,What is the Hardship Award worth?,written,main
+195,FE01,fees,pcm,original,direct,How much be di Tier 1 award?,mt_human_fixed,main
+196,FE01,fees,pcm,paraphrase,indirect,Wetin di Hardship Award worth?,mt_human_fixed,main
+197,FE02,fees,en,original,direct,How much money will I get from Tier 2?,written,main
+198,FE02,fees,en,paraphrase,direct,How much does the Merit Support Award pay?,written,main
+199,FE02,fees,pcm,original,direct,How moni I go get from Tier 2,mt_as_is,main
+200,FE02,fees,pcm,paraphrase,direct,How much di Merit Support Award dey pay?,mt_as_is,main
+201,FE03,fees,en,original,direct,Do I have to pay to apply for the bursary?,written,main
+202,FE03,fees,en,paraphrase,indirect,Is applying for the bursary free?,written,main
+203,FE03,fees,pcm,original,direct,Shey I need pay make I apply for di bursary?,mt_as_is,main
+204,FE03,fees,pcm,paraphrase,indirect,Shey you dey apply for di bursary free?,mt_as_is,main
+205,FE04,fees,en,original,direct,How much does it cost to replace a lost student ID card?,written,main
+206,FE04,fees,en,paraphrase,indirect,I lost my ID card. Is a new one free?,written,main
+207,FE04,fees,pcm,original,direct,wetin e go cost to replace my student ID card wey lost?,mt_human_fixed,main
+208,FE04,fees,pcm,paraphrase,indirect,I lose my ID card. Dem go give me new one free?,mt_human_fixed,main
+209,FE05,fees,en,original,direct,What is the tuition fee for the Faculty of Science?,written,main
+210,FE05,fees,en,paraphrase,direct,How much do Science students pay as school fees?,written,main
+211,FE05,fees,pcm,original,direct,Na wetin be di tuition fee for di Faculty of Science?,mt_as_is,main
+212,FE05,fees,pcm,paraphrase,direct,How much Science student dey pay as school fee?,mt_human_fixed,main
+213,FE06,fees,en,original,direct,How much is the late registration fee?,written,main
+214,FE06,fees,en,paraphrase,direct,What will I pay if I register late?,written,main
+215,FE06,fees,pcm,original,direct,how much be di late registration fee?,mt_as_is,main
+216,FE06,fees,pcm,paraphrase,direct,Wetin I go pay if I register late?,mt_as_is,main
+217,FE07,fees,en,original,direct,How much is hostel accommodation for the session?,written,main
+218,FE07,fees,en,paraphrase,direct,What does a hostel bed cost this session?,written,main
+219,FE07,fees,pcm,original,direct,How much be hostel accommodation for di session?,mt_as_is,main
+220,FE07,fees,pcm,paraphrase,direct,Wetin bed for hostel cost for dis session?,mt_as_is,main
+221,FE08,fees,en,original,direct,"Someone asked me to pay 5,000 naira to be shortlisted. Is that a real fee?",written,main
+222,FE08,fees,en,paraphrase,indirect,A man on WhatsApp says he can fast-track my bursary for a small transfer. Should I trust him?,written,main
+223,FE08,fees,pcm,original,direct,"Someone say make I pay 5,000 naira make dem dey shortlisted. Is dat a real fee?",mt_as_is,main
+224,FE08,fees,pcm,paraphrase,indirect,One man for WhatsApp tok say hin fit fast track my bursary for small transfer,mt_as_is,main
+225,FE09,fees,en,original,direct,How much is the first instalment for Tier 1?,written,extra
+226,FE09,fees,en,paraphrase,direct,What amount will I receive in the first Hardship Award payment?,written,extra
+227,FE09,fees,pcm,original,direct,How much be di first installment for Tier 1?,mt_as_is,extra
+228,FE09,fees,pcm,paraphrase,direct,How much moni I go receive for di first Hardship Award payment?,mt_human_fixed,extra
+229,FE10,fees,en,original,direct,How much is the second instalment for Tier 2?,written,extra
+230,FE10,fees,en,paraphrase,indirect,"After the December money, what's left of my Merit Support Award?",written,extra
+231,FE10,fees,pcm,original,direct,How much be di second installment for Tier 2?,mt_as_is,extra
+232,FE10,fees,pcm,paraphrase,indirect,"Afta di December moni, wetin remain for my Merit Support Award?",mt_as_is,extra
+233,FE11,fees,en,original,direct,What is the tuition fee for the Faculty of Law?,written,extra
+234,FE11,fees,en,paraphrase,direct,How much do Law students pay for tuition?,written,extra
+235,FE11,fees,pcm,original,direct,Na wetin be di tuition fee for di Faculty of Law?,mt_as_is,extra
+236,FE11,fees,pcm,paraphrase,direct,How much Law student dey pay for tuition?,mt_human_fixed,extra
+237,FE12,fees,en,original,direct,How much is the acceptance fee for new students?,written,extra
+238,FE12,fees,en,paraphrase,direct,What do 100 level students pay as acceptance fee?,written,extra
+239,FE12,fees,pcm,original,direct,How much be di acceptance fee for new student dem?,mt_as_is,extra
+240,FE12,fees,pcm,paraphrase,direct,Wetin 100 level student dey pay as acceptance fee?,mt_as_is,extra
+241,FE13,fees,en,original,direct,How much is the ICT and portal fee?,written,extra
+242,FE13,fees,en,paraphrase,indirect,What does the university charge students for the portal each session?,written,extra
+243,FE13,fees,pcm,original,direct,How much be di ICT and portal fee?,mt_as_is,extra
+244,FE13,fees,pcm,paraphrase,indirect,Wetin di university dey charge students for di portal each session?,mt_as_is,extra
+245,FE14,fees,en,original,direct,What is the total bursary budget for this session?,written,extra
+246,FE14,fees,en,paraphrase,indirect,How big is the bursary fund this year?,written,extra
+247,FE14,fees,pcm,original,direct,Na wetin be di total bursary budget for dis session,mt_as_is,extra
+248,FE14,fees,pcm,paraphrase,indirect,How big be di bursary fund dis year?,mt_as_is,extra
+249,FE15,fees,en,original,direct,How much is the laboratory fee for Science students?,written,extra
+250,FE15,fees,en,paraphrase,direct,What do Engineering students pay for lab charges?,written,extra
+251,FE15,fees,pcm,original,direct,How much be di laboratory fee for Science student,mt_as_is,extra
+252,FE15,fees,pcm,paraphrase,direct,Wetin Engineering student dey pay for lab charges?,mt_as_is,extra
+253,FE16,fees,en,original,direct,Do I have to pay back the bursary?,written,extra
+254,FE16,fees,en,paraphrase,indirect,Is the bursary a loan I'll have to return later?,written,extra
+255,FE16,fees,pcm,original,direct,i go need pay back di bursary?,mt_human_fixed,extra
+256,FE16,fees,pcm,paraphrase,indirect,Shey di bursary be loan wey I go need return later?,mt_as_is,extra

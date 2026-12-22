@@ -1,0 +1,3 @@
+model,accuracy,macro_F1,mistakes (of 32)
+A: Baseline (TF-IDF + LogReg),75%,0.71,8
+B: Fine-tuned (AfroXLMR),97%,0.97,1

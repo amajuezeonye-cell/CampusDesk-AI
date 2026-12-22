@@ -1,0 +1,14 @@
+family_id,english,pidgin_mt,pidgin_final,notes
+DL05,When do I need to show up for verification?,wen I need show up for verification?,wen I go need show up for verification?,
+EL04,I am a part-time student. Can I apply?,I be part-time student. Can I apply?,I be part-time student. shey i go fit apply?,
+EL05,I'm doing my master's degree. Do I qualify?,I dey do my master's degree. Do I qualify?,I dey do my master's degree. I go fit qualify?,
+DC04,Do I need a recommendation letter from my Head of Department?,Shey I need recommendation letter from my Head of Department?,Shey I go need recommendation letter from my Head of Department?,
+FE01,What is the Hardship Award worth?,Wetin be di Hardship Award worth?,Wetin di Hardship Award worth?,kept award name
+FE04,How much does it cost to replace a lost student ID card?,How much e cost to replace lost student ID card?,wetin e go cost to replace my student ID card wey lost?,
+FE04,I lost my ID card. Is a new one free?,I lose my ID card. Is a new one free?,I lose my ID card. Dem go give me new one free?,earlier fix was jumbled
+DC02,Is the fee receipt one of the required documents?,Shey di fee collect one of di document wey we need?,Shey di fee receipt dey among di document wey we need?,receipt mistranslated as collect
+DL07,How many days do I have to accept the award?,How many days I go take accept di ourrd?,How many days I go take accept di award?,spelling glitch ourrd
+FE01,How much is the Tier 1 award?,How much be di Tier 1 ourrd?,How much be di Tier 1 award?,spelling glitch ourrd
+DC08,I opened a new bank account. What proof do I need to switch my award to it?,I open new bank account. Wetin be di proof wey I need to swit myrd to it?,I open new bank account. Wetin be di proof wey I need to switch my award to am?,late fix (4b review): garbled 'swit myrd' -> switch my award
+EL02,I just got admitted this session. Is the bursary for me too?,na so I just hear for dis session. Is di bursary for me too?,Dem just admit me dis session. Shey di bursary dey for me too?,late fix (4b review): meaning lost ('just got admitted')
+FE05,How much do Science students pay as school fees?,How many Science student dey pay as school fee?,How much Science student dey pay as school fee?,late fix (4b review): 'how many' -> 'how much'

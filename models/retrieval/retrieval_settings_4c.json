@@ -1,0 +1,14 @@
+{
+  "embedder": "BAAI/bge-m3",
+  "passage_text": "doc_title + '. ' + text",
+  "candidates": 10,
+  "top_k": 3,
+  "intent_model_dir": "/content/drive/MyDrive/CampusDesk-AI/models/afroxlmr_intent",
+  "intent_bonus": 0.05,
+  "floor": 0.5,
+  "amended_by": {
+    "CIR1-2": "AMD1-1",
+    "VER-3": "AMD2-1"
+  },
+  "topics_file": "data/retrieval/passage_topics.csv"
+}

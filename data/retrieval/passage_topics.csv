@@ -1,0 +1,123 @@
+passage_id,heading,topics
+POL-1.1,Purpose,fees
+POL-1.2,Scope and how to read this policy,
+POL-1.3,Funding,fees
+POL-2.1,Definitions,
+POL-3.1,General conditions,eligibility
+POL-3.2,Students who are not eligible,eligibility
+POL-3.3,One award per session,eligibility
+POL-3.4,State of origin and nationality,eligibility
+POL-4.1,"Award tiers, amounts and number of awards",fees|eligibility
+POL-4.2,Payment in instalments,fees|deadline
+POL-5.1,Documents for all applicants,documents
+POL-5.2,Additional documents for Tier 1,documents
+POL-5.3,Students with disabilities,documents
+POL-5.4,Lost student ID card,documents
+POL-6.1,How to apply,
+POL-6.2,Dates,deadline
+POL-6.3,Application fee,fees
+POL-7.1,Checking applications,
+POL-7.2,Shortlisting and verification,documents
+POL-7.3,Priority for Tier 1,eligibility
+POL-7.4,Ranking for Tier 2,eligibility
+POL-7.5,Reserve list,
+POL-8.1,Bank account,fees
+POL-8.2,Second instalment,fees|deadline
+POL-9.1,"Withdrawal, suspension or rustication",fees|eligibility
+POL-9.2,Not a loan,fees
+POL-10.1,False or forged documents,documents
+POL-11.1,Personal data,
+POL-12.1,Responsibility,
+POL-12.2,Bursary Assessment Panel,
+POL-12.3,Review of this policy,
+POL-VH,Version history,
+CIR1-1,Introduction,eligibility
+CIR1-2,Timetable,deadline
+CIR1-3,Who can apply,eligibility
+CIR1-4,Documents to upload,documents
+CIR1-5,How to apply,fees
+CIR1-6,Enquiries,
+AMD1-1,Extension of the closing date,deadline
+AMD1-2,What does not change,deadline
+AMD1-3,Applications already submitted,deadline
+GUIDE-1,Before you start,documents
+GUIDE-2,Step by step,documents
+GUIDE-3,Uploading documents,documents
+GUIDE-4,Your application reference number,
+GUIDE-5,Editing your application,deadline
+GUIDE-6,Common mistakes to avoid,documents
+GUIDE-7,Paper applications,
+GUIDE-8,Technical problems,
+VER-1,Shortlisting,deadline
+VER-2,Verification schedule,deadline
+VER-3,Venue,
+VER-4,What to bring,documents
+VER-5,Conduct of verification,documents|deadline
+VER-6,After verification,deadline
+AMD2-1,Change of venue,
+AMD2-2,What does not change,
+PAY-1,Accepting your award,deadline
+PAY-2,Bank account rules,fees
+PAY-3,Payment of instalments,fees|deadline
+PAY-4,Failed payments,fees
+PAY-5,Changing your bank details,documents|fees
+PAY-6,Second instalment,fees|deadline
+PRIV-1,Who we are,
+PRIV-2,What data we collect,
+PRIV-3,Why we use your data,
+PRIV-4,Who can see your data,
+PRIV-5,How long we keep your data,
+PRIV-6,Your rights,
+FRAUD-1,Warning,fees
+FRAUD-2,The Bursary is free,fees
+FRAUD-3,Never share these details,
+FRAUD-4,Official channels only,
+FRAUD-5,Report fraud,fees
+CHARTER-1,Where to find us,
+CHARTER-2,Opening hours,
+CHARTER-3,Contact channels and response times,
+CHARTER-4,What to include when you contact us,
+CHARTER-5,Our service standards,
+CHARTER-6,Complaints about our service,
+FAQ-Q1,Who can apply for the bursary?,eligibility
+FAQ-Q2,Can I apply for both tiers?,eligibility
+FAQ-Q3,Do I need to pay anything to apply?,fees
+FAQ-Q4,Can someone else apply for me?,eligibility
+FAQ-Q5,I am an international student. Can I apply?,eligibility
+FAQ-Q6,Can I change my tier after I have submitted?,deadline
+FAQ-Q7,I forgot my application reference number. Where can I find it?,
+FAQ-Q8,How do I check my application status?,
+FAQ-Q9,Does applying guarantee an award?,eligibility|fees
+FAQ-Q10,Who decides who gets an award?,eligibility
+FAQ-Q11,How much will I receive?,fees
+FAQ-Q12,When will I be paid?,fees|deadline
+FAQ-Q13,I don't have a bank account yet. Can I still apply?,fees
+FAQ-Q14,Can the money be paid into my parent's account?,fees
+FAQ-Q15,My payment failed. What should I do?,fees|deadline
+FAQ-Q16,Is the bursary a loan?,fees
+FAQ-Q17,How is my personal data protected?,
+FEES-F01,Tuition fee,fees
+FEES-F02,Tuition fee,fees
+FEES-F03,Tuition fee,fees
+FEES-F04,Tuition fee,fees
+FEES-F05,Tuition fee,fees
+FEES-F06,Tuition fee,fees
+FEES-F07,ICT and portal fee,fees
+FEES-F08,Health services fee,fees
+FEES-F09,Library fee,fees
+FEES-F10,Sports and recreation fee,fees
+FEES-F11,Laboratory fee,fees
+FEES-F12,Acceptance fee,fees
+FEES-F13,Student ID card (first issue),fees
+FEES-F14,Late registration fee,fees
+FEES-F15,Replacement student ID card,fees
+FEES-F16,Change of course fee,fees
+FEES-F17,Academic transcript,fees
+FEES-F18,Hostel - standard room (4 students per room),fees
+FEES-F19,Hostel - premium room (2 students per room),fees
+FEES-F20,Student Support Bursary application fee,fees
+DISB-D01,Hardship Award,fees|deadline
+DISB-D02,Hardship Award,fees|deadline
+DISB-D03,Merit Support Award,fees|deadline
+DISB-D04,Merit Support Award,fees|deadline
+DISB-D05,Corrections payment run,fees|deadline

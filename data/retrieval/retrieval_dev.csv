@@ -1,0 +1,77 @@
+q_id,family_id,intent,lang,variant,style,kind,text,gold_ids
+5,DL02,deadline,en,original,direct,answerable,Has the application deadline been extended?,AMD1-1|AMD1-3
+6,DL02,deadline,en,paraphrase,indirect,answerable,Did the bursary office give us more time to apply?,AMD1-1|AMD1-3
+7,DL02,deadline,pcm,original,direct,answerable,Shey dem extend di application deadline?,AMD1-1|AMD1-3
+8,DL02,deadline,pcm,paraphrase,indirect,answerable,Shey di bursary office give us more time to apply?,AMD1-1|AMD1-3
+21,DL06,deadline,en,original,direct,answerable,When will the bursary results come out?,VER-6|CIR1-2
+22,DL06,deadline,en,paraphrase,indirect,answerable,I'm still waiting to hear if I got the bursary. Are the results out yet?,VER-6|CIR1-2
+23,DL06,deadline,pcm,original,direct,answerable,Wen di bursary result go kom out?,VER-6|CIR1-2
+24,DL06,deadline,pcm,paraphrase,indirect,answerable,I still dey wait to hear if I get di bursary. Shey di result don out yet?,VER-6|CIR1-2
+25,DL07,deadline,en,original,direct,answerable,How many days do I have to accept the award?,PAY-1|CIR1-2
+26,DL07,deadline,en,paraphrase,direct,answerable,What is the deadline for accepting my award after the results?,PAY-1|CIR1-2
+27,DL07,deadline,pcm,original,direct,answerable,How many days I go take accept di award?,PAY-1|CIR1-2
+28,DL07,deadline,pcm,paraphrase,direct,answerable,Wetin be di deadline for accepting my award afta di result?,PAY-1|CIR1-2
+41,DL11,deadline,en,original,direct,answerable,Until when can I edit my submitted application?,GUIDE-5|AMD1-3|FAQ-Q6
+42,DL11,deadline,en,paraphrase,indirect,answerable,I made a mistake in my form after submitting. Is it too late to correct it?,GUIDE-5|AMD1-3|FAQ-Q6
+43,DL11,deadline,pcm,original,direct,answerable,Until wen I fit edit my application wey dem submit?,GUIDE-5|AMD1-3|FAQ-Q6
+44,DL11,deadline,pcm,paraphrase,indirect,answerable,I make mistake for my form afta dey submit am. E too late to correct am?,GUIDE-5|AMD1-3|FAQ-Q6
+137,EL03,eligibility,en,original,direct,answerable,What is the minimum CGPA to apply?,POL-3.1|CIR1-3|FAQ-Q1
+138,EL03,eligibility,en,paraphrase,direct,answerable,My CGPA is 2.4. Do I meet the requirement?,POL-3.1|CIR1-3|FAQ-Q1
+139,EL03,eligibility,pcm,original,direct,answerable,Wetin be di minimum CGPA wey dem go apply?,POL-3.1|CIR1-3|FAQ-Q1
+140,EL03,eligibility,pcm,paraphrase,direct,answerable,My CGPA na 2.4. Do I meet di requirement?,POL-3.1|CIR1-3|FAQ-Q1
+149,EL06,eligibility,en,original,direct,answerable,I already have a full scholarship. Can I still apply?,POL-3.2
+150,EL06,eligibility,en,paraphrase,indirect,answerable,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,POL-3.2
+151,EL06,eligibility,pcm,original,direct,answerable,"I don get full scholarship, I fit still apply?",POL-3.2
+152,EL06,eligibility,pcm,paraphrase,indirect,answerable,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,POL-3.2
+161,EL09,eligibility,en,original,direct,answerable,Can international students apply for the bursary?,POL-3.4|FAQ-Q5
+162,EL09,eligibility,en,paraphrase,direct,answerable,Are foreign students eligible for the Student Support Bursary?,POL-3.4|FAQ-Q5
+163,EL09,eligibility,pcm,original,direct,answerable,Can international student apply for di bursary?,POL-3.4|FAQ-Q5
+164,EL09,eligibility,pcm,paraphrase,direct,answerable,Shey foreign student dey eligible for di Student Support Bursary?,POL-3.4|FAQ-Q5
+177,EL13,eligibility,en,original,direct,answerable,Can a student who is suspended apply for the bursary?,POL-3.2
+178,EL13,eligibility,en,paraphrase,indirect,answerable,I'm serving a suspension right now. Is the bursary off the table for me?,POL-3.2
+179,EL13,eligibility,pcm,original,direct,answerable,Can a student wey dem suspend dey apply for di bursary?,POL-3.2
+180,EL13,eligibility,pcm,paraphrase,indirect,answerable,I dey serve suspension now. Dat one mean say di bursary no go reach me?,POL-3.2
+81,DC05,documents,en,original,direct,answerable,What should I bring to the verification exercise?,VER-4
+82,DC05,documents,en,paraphrase,direct,answerable,Do I need the original copies of my documents for verification?,VER-4
+83,DC05,documents,pcm,original,direct,answerable,Wetin I suppose bring to di verification exercise?,VER-4
+84,DC05,documents,pcm,paraphrase,direct,answerable,Shey I need di original copies of my document wey I go use verification?,VER-4
+85,DC06,documents,en,original,direct,answerable,What file format should my uploaded documents be in?,GUIDE-3
+86,DC06,documents,en,paraphrase,direct,answerable,"Can I upload my documents as JPG, and how big can each file be?",GUIDE-3
+87,DC06,documents,pcm,original,direct,answerable,Which file format I suppose get for document dem wey I upload?,GUIDE-3
+88,DC06,documents,pcm,paraphrase,direct,answerable,"I fit upload my document as JPG, and how big each file fit be?",GUIDE-3
+89,DC07,documents,en,original,direct,answerable,I lost my student ID card. What can I attach instead?,POL-5.4
+90,DC07,documents,en,paraphrase,indirect,answerable,My ID card is missing. What will the office accept in its place?,POL-5.4
+91,DC07,documents,pcm,original,direct,answerable,I lose my student ID card. Wetin I fit attach instead,POL-5.4
+92,DC07,documents,pcm,paraphrase,indirect,answerable,My ID card don dey miss. Wetin di office go accept for hin place?,POL-5.4
+105,DC11,documents,en,original,direct,answerable,My father died. Which document can I use instead of the income letter?,POL-5.2
+106,DC11,documents,en,paraphrase,indirect,answerable,My sponsor passed away last year. What proof will the panel accept?,POL-5.2
+107,DC11,documents,pcm,original,direct,answerable,My papa don die. Which document I fit use instead of di income letter?,POL-5.2
+108,DC11,documents,pcm,paraphrase,indirect,answerable,My sponsor die last year. Wetin di panel go accept as proof?,POL-5.2
+197,FE02,fees,en,original,direct,answerable,How much money will I get from Tier 2?,POL-4.1|FAQ-Q11
+198,FE02,fees,en,paraphrase,direct,answerable,How much does the Merit Support Award pay?,POL-4.1|FAQ-Q11
+199,FE02,fees,pcm,original,direct,answerable,How moni I go get from Tier 2,POL-4.1|FAQ-Q11
+200,FE02,fees,pcm,paraphrase,direct,answerable,How much di Merit Support Award dey pay?,POL-4.1|FAQ-Q11
+201,FE03,fees,en,original,direct,answerable,Do I have to pay to apply for the bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20
+202,FE03,fees,en,paraphrase,indirect,answerable,Is applying for the bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20
+203,FE03,fees,pcm,original,direct,answerable,Shey I need pay make I apply for di bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20
+204,FE03,fees,pcm,paraphrase,indirect,answerable,Shey you dey apply for di bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20
+205,FE04,fees,en,original,direct,answerable,How much does it cost to replace a lost student ID card?,FEES-F15
+206,FE04,fees,en,paraphrase,indirect,answerable,I lost my ID card. Is a new one free?,FEES-F15
+207,FE04,fees,pcm,original,direct,answerable,wetin e go cost to replace my student ID card wey lost?,FEES-F15
+208,FE04,fees,pcm,paraphrase,indirect,answerable,I lose my ID card. Dem go give me new one free?,FEES-F15
+241,FE13,fees,en,original,direct,answerable,How much is the ICT and portal fee?,FEES-F07
+242,FE13,fees,en,paraphrase,indirect,answerable,What does the university charge students for the portal each session?,FEES-F07
+243,FE13,fees,pcm,original,direct,answerable,How much be di ICT and portal fee?,FEES-F07
+244,FE13,fees,pcm,paraphrase,indirect,answerable,Wetin di university dey charge students for di portal each session?,FEES-F07
+GAP01_en,GAP01,gap: appeal,en,original,direct,gap,My bursary application was rejected. How can I appeal the decision?,
+GAP01_pcm,GAP01,gap: appeal,pcm,original,direct,gap,Dem reject my bursary application. How I go take appeal di decision?,
+GAP02_en,GAP02,gap: renewal,en,original,direct,gap,"If I get the bursary this year, will it be renewed automatically next session?",
+GAP02_pcm,GAP02,gap: renewal,pcm,original,direct,gap,"If I get di bursary dis year, dem go renew am by itself for next session?",
+GAP03_en,GAP03,gap: missed verification,en,original,direct,gap,I was sick on my verification day and could not attend. Can I come on another day?,
+GAP03_pcm,GAP03,gap: missed verification,pcm,original,direct,gap,I sick for my verification day and I no fit come. I fit come another day?,
+GAP04_en,GAP04,gap: direct entry,en,original,direct,gap,I am a direct entry student and I don't have a CGPA yet. Can I apply?,
+GAP04_pcm,GAP04,gap: direct entry,pcm,original,direct,gap,I be direct entry student and I never get CGPA. I fit apply?,
+GAP05_en,GAP05,gap: challenging results,en,original,direct,gap,I think the panel made a mistake with my result. How can I challenge it?,
+GAP05_pcm,GAP05,gap: challenging results,pcm,original,direct,gap,I think say di panel make mistake for my result. How I fit challenge am?,
+GAP06_en,GAP06,gap: past statistics,en,original,direct,gap,How many students applied for the bursary last year?,
+GAP06_pcm,GAP06,gap: past statistics,pcm,original,direct,gap,How many student apply for di bursary last year?,

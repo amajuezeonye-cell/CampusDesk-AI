@@ -1,0 +1,193 @@
+model,q_id,intent,lang,style,text,gold_ids,retrieved,top_score,hit_at_1,hit_at_3
+MiniLM (English),5,deadline,en,direct,Has the application deadline been extended?,AMD1-1|AMD1-3,AMD1-3 | CIR1-2 | AMD1-1,0.512,True,True
+E5-base (multilingual),5,deadline,en,direct,Has the application deadline been extended?,AMD1-1|AMD1-3,AMD1-3 | AMD1-1 | AMD1-2,0.845,True,True
+BGE-M3 (multilingual),5,deadline,en,direct,Has the application deadline been extended?,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,0.645,True,True
+MiniLM (English),6,deadline,en,indirect,Did the bursary office give us more time to apply?,AMD1-1|AMD1-3,PRIV-5 | CIR1-2 | PAY-1,0.517,False,False
+E5-base (multilingual),6,deadline,en,indirect,Did the bursary office give us more time to apply?,AMD1-1|AMD1-3,AMD1-3 | AMD1-1 | POL-1.2,0.833,True,True
+BGE-M3 (multilingual),6,deadline,en,indirect,Did the bursary office give us more time to apply?,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,0.575,False,True
+MiniLM (English),7,deadline,pcm,direct,Shey dem extend di application deadline?,AMD1-1|AMD1-3,AMD1-3 | AMD1-1 | CIR1-2,0.476,True,True
+E5-base (multilingual),7,deadline,pcm,direct,Shey dem extend di application deadline?,AMD1-1|AMD1-3,AMD1-3 | AMD1-1 | GUIDE-5,0.817,True,True
+BGE-M3 (multilingual),7,deadline,pcm,direct,Shey dem extend di application deadline?,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,0.574,True,True
+MiniLM (English),8,deadline,pcm,indirect,Shey di bursary office give us more time to apply?,AMD1-1|AMD1-3,VER-5 | CIR1-2 | FAQ-Q4,0.527,False,False
+E5-base (multilingual),8,deadline,pcm,indirect,Shey di bursary office give us more time to apply?,AMD1-1|AMD1-3,AMD1-3 | AMD1-1 | POL-1.2,0.824,True,True
+BGE-M3 (multilingual),8,deadline,pcm,indirect,Shey di bursary office give us more time to apply?,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,0.581,False,True
+MiniLM (English),21,deadline,en,direct,When will the bursary results come out?,VER-6|CIR1-2,CIR1-2 | PAY-1 | VER-6,0.626,True,True
+E5-base (multilingual),21,deadline,en,direct,When will the bursary results come out?,VER-6|CIR1-2,VER-6 | PRIV-5 | POL-VH,0.85,True,True
+BGE-M3 (multilingual),21,deadline,en,direct,When will the bursary results come out?,VER-6|CIR1-2,VER-6 | CIR1-2 | PAY-1,0.639,True,True
+MiniLM (English),22,deadline,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,VER-6|CIR1-2,VER-6 | PAY-1 | VER-1,0.545,True,True
+E5-base (multilingual),22,deadline,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,VER-6|CIR1-2,VER-6 | PRIV-5 | FAQ-Q8,0.843,True,True
+BGE-M3 (multilingual),22,deadline,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,VER-6|CIR1-2,PAY-1 | FAQ-Q8 | VER-6,0.63,False,True
+MiniLM (English),23,deadline,pcm,direct,Wen di bursary result go kom out?,VER-6|CIR1-2,PAY-1 | POL-6.2 | POL-9.1,0.461,False,False
+E5-base (multilingual),23,deadline,pcm,direct,Wen di bursary result go kom out?,VER-6|CIR1-2,FAQ-Q11 | VER-6 | PRIV-5,0.805,False,True
+BGE-M3 (multilingual),23,deadline,pcm,direct,Wen di bursary result go kom out?,VER-6|CIR1-2,VER-6 | PAY-1 | FAQ-Q8,0.582,True,True
+MiniLM (English),24,deadline,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,VER-6|CIR1-2,PAY-1 | VER-5 | VER-6,0.478,False,True
+E5-base (multilingual),24,deadline,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,VER-6|CIR1-2,PRIV-5 | FAQ-Q8 | FAQ-Q12,0.823,False,False
+BGE-M3 (multilingual),24,deadline,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,VER-6|CIR1-2,VER-6 | PAY-1 | FAQ-Q8,0.588,True,True
+MiniLM (English),25,deadline,en,direct,How many days do I have to accept the award?,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,0.583,True,True
+E5-base (multilingual),25,deadline,en,direct,How many days do I have to accept the award?,PAY-1|CIR1-2,PAY-1 | PAY-3 | DISB-D03,0.872,True,True
+BGE-M3 (multilingual),25,deadline,en,direct,How many days do I have to accept the award?,PAY-1|CIR1-2,PAY-1 | DISB-D01 | DISB-D03,0.721,True,True
+MiniLM (English),26,deadline,en,direct,What is the deadline for accepting my award after the results?,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,0.586,True,True
+E5-base (multilingual),26,deadline,en,direct,What is the deadline for accepting my award after the results?,PAY-1|CIR1-2,PAY-1 | VER-6 | CIR1-2,0.868,True,True
+BGE-M3 (multilingual),26,deadline,en,direct,What is the deadline for accepting my award after the results?,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,0.715,True,True
+MiniLM (English),27,deadline,pcm,direct,How many days I go take accept di award?,PAY-1|CIR1-2,DISB-D03 | DISB-D01 | DISB-D04,0.559,False,False
+E5-base (multilingual),27,deadline,pcm,direct,How many days I go take accept di award?,PAY-1|CIR1-2,PAY-1 | PAY-3 | POL-4.2,0.85,True,True
+BGE-M3 (multilingual),27,deadline,pcm,direct,How many days I go take accept di award?,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,0.655,True,True
+MiniLM (English),28,deadline,pcm,direct,Wetin be di deadline for accepting my award afta di result?,PAY-1|CIR1-2,DISB-D03 | DISB-D01 | PAY-1,0.561,False,True
+E5-base (multilingual),28,deadline,pcm,direct,Wetin be di deadline for accepting my award afta di result?,PAY-1|CIR1-2,PAY-1 | VER-6 | PAY-3,0.855,True,True
+BGE-M3 (multilingual),28,deadline,pcm,direct,Wetin be di deadline for accepting my award afta di result?,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,0.632,True,True
+MiniLM (English),41,deadline,en,direct,Until when can I edit my submitted application?,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,0.475,True,True
+E5-base (multilingual),41,deadline,en,direct,Until when can I edit my submitted application?,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,0.876,True,True
+BGE-M3 (multilingual),41,deadline,en,direct,Until when can I edit my submitted application?,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,0.703,True,True
+MiniLM (English),42,deadline,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | PAY-4 | FAQ-Q6,0.408,False,True
+E5-base (multilingual),42,deadline,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | FAQ-Q6 | PAY-4,0.843,False,True
+BGE-M3 (multilingual),42,deadline,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | PAY-4 | GUIDE-6,0.605,False,False
+MiniLM (English),43,deadline,pcm,direct,Until wen I fit edit my application wey dem submit?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q6 | GUIDE-5 | FAQ-Q4,0.39,True,True
+E5-base (multilingual),43,deadline,pcm,direct,Until wen I fit edit my application wey dem submit?,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | PRIV-5,0.83,True,True
+BGE-M3 (multilingual),43,deadline,pcm,direct,Until wen I fit edit my application wey dem submit?,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | PRIV-5,0.66,True,True
+MiniLM (English),44,deadline,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | PAY-4 | AMD2-2,0.353,False,False
+E5-base (multilingual),44,deadline,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | PAY-4 | FEES-F14,0.833,False,False
+BGE-M3 (multilingual),44,deadline,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,GUIDE-5|AMD1-3|FAQ-Q6,PAY-4 | FAQ-Q15 | GUIDE-6,0.519,False,False
+MiniLM (English),137,eligibility,en,direct,What is the minimum CGPA to apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | FAQ-Q1 | POL-3.1,0.643,True,True
+E5-base (multilingual),137,eligibility,en,direct,What is the minimum CGPA to apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,0.834,True,True
+BGE-M3 (multilingual),137,eligibility,en,direct,What is the minimum CGPA to apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,0.623,True,True
+MiniLM (English),138,eligibility,en,direct,My CGPA is 2.4. Do I meet the requirement?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | FAQ-Q1 | POL-7.4,0.656,True,True
+E5-base (multilingual),138,eligibility,en,direct,My CGPA is 2.4. Do I meet the requirement?,POL-3.1|CIR1-3|FAQ-Q1,POL-3.1 | CIR1-3 | FAQ-Q1,0.84,True,True
+BGE-M3 (multilingual),138,eligibility,en,direct,My CGPA is 2.4. Do I meet the requirement?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,0.612,True,True
+MiniLM (English),139,eligibility,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | FAQ-Q1 | POL-3.1,0.581,True,True
+E5-base (multilingual),139,eligibility,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | POL-7.3,0.808,True,True
+BGE-M3 (multilingual),139,eligibility,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,0.59,True,True
+MiniLM (English),140,eligibility,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | FAQ-Q1 | POL-7.4,0.578,True,True
+E5-base (multilingual),140,eligibility,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,POL-3.1|CIR1-3|FAQ-Q1,POL-3.1 | CIR1-3 | POL-7.3,0.823,True,True
+BGE-M3 (multilingual),140,eligibility,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | POL-7.4,0.542,True,True
+MiniLM (English),149,eligibility,en,direct,I already have a full scholarship. Can I still apply?,POL-3.2,FAQ-Q13 | FAQ-Q4 | FAQ-Q5,0.585,False,False
+E5-base (multilingual),149,eligibility,en,direct,I already have a full scholarship. Can I still apply?,POL-3.2,FAQ-Q13 | FAQ-Q5 | FAQ-Q2,0.86,False,False
+BGE-M3 (multilingual),149,eligibility,en,direct,I already have a full scholarship. Can I still apply?,POL-3.2,FAQ-Q13 | AMD1-3 | POL-3.2,0.635,False,True
+MiniLM (English),150,eligibility,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,POL-3.2,POL-3.2 | FAQ-Q13 | POL-3.1,0.597,True,True
+E5-base (multilingual),150,eligibility,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,POL-3.2,FAQ-Q2 | FAQ-Q16 | POL-3.2,0.859,False,True
+BGE-M3 (multilingual),150,eligibility,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,POL-3.2,POL-3.2 | FAQ-Q1 | FAQ-Q16,0.619,True,True
+MiniLM (English),151,eligibility,pcm,direct,"I don get full scholarship, I fit still apply?",POL-3.2,FAQ-Q13 | FAQ-Q4 | FAQ-Q5,0.491,False,False
+E5-base (multilingual),151,eligibility,pcm,direct,"I don get full scholarship, I fit still apply?",POL-3.2,FAQ-Q13 | FAQ-Q5 | FAQ-Q2,0.847,False,False
+BGE-M3 (multilingual),151,eligibility,pcm,direct,"I don get full scholarship, I fit still apply?",POL-3.2,FAQ-Q13 | POL-3.2 | FAQ-Q3,0.641,False,True
+MiniLM (English),152,eligibility,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,POL-3.2,POL-3.2 | FAQ-Q13 | FAQ-Q3,0.537,True,True
+E5-base (multilingual),152,eligibility,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,POL-3.2,FAQ-Q2 | FAQ-Q16 | FAQ-Q13,0.847,False,False
+BGE-M3 (multilingual),152,eligibility,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,POL-3.2,FAQ-Q16 | FAQ-Q3 | FAQ-Q13,0.628,False,False
+MiniLM (English),161,eligibility,en,direct,Can international students apply for the bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q1,0.808,True,True
+E5-base (multilingual),161,eligibility,en,direct,Can international students apply for the bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q4,0.877,True,True
+BGE-M3 (multilingual),161,eligibility,en,direct,Can international students apply for the bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q1,0.733,True,True
+MiniLM (English),162,eligibility,en,direct,Are foreign students eligible for the Student Support Bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.2 | POL-3.4,0.755,True,True
+E5-base (multilingual),162,eligibility,en,direct,Are foreign students eligible for the Student Support Bursary?,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | POL-1.1,0.887,True,True
+BGE-M3 (multilingual),162,eligibility,en,direct,Are foreign students eligible for the Student Support Bursary?,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,0.725,True,True
+MiniLM (English),163,eligibility,pcm,direct,Can international student apply for di bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | FAQ-Q4 | POL-3.4,0.811,True,True
+E5-base (multilingual),163,eligibility,pcm,direct,Can international student apply for di bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.2,0.87,True,True
+BGE-M3 (multilingual),163,eligibility,pcm,direct,Can international student apply for di bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.2,0.691,True,True
+MiniLM (English),164,eligibility,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.1,0.657,True,True
+E5-base (multilingual),164,eligibility,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,POL-3.4|FAQ-Q5,POL-3.4 | POL-1.1 | FAQ-Q5,0.877,True,True
+BGE-M3 (multilingual),164,eligibility,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,0.704,True,True
+MiniLM (English),177,eligibility,en,direct,Can a student who is suspended apply for the bursary?,POL-3.2,POL-9.1 | POL-10.1 | POL-3.2,0.717,False,True
+E5-base (multilingual),177,eligibility,en,direct,Can a student who is suspended apply for the bursary?,POL-3.2,POL-3.2 | FAQ-Q4 | POL-9.1,0.857,True,True
+BGE-M3 (multilingual),177,eligibility,en,direct,Can a student who is suspended apply for the bursary?,POL-3.2,POL-3.2 | FAQ-Q1 | POL-9.1,0.688,True,True
+MiniLM (English),178,eligibility,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,POL-3.2,POL-9.1 | FAQ-Q16 | POL-5.3,0.411,False,False
+E5-base (multilingual),178,eligibility,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,POL-3.2,FAQ-Q16 | POL-9.1 | FAQ-Q4,0.868,False,False
+BGE-M3 (multilingual),178,eligibility,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,POL-3.2,FAQ-Q16 | POL-9.1 | POL-3.2,0.624,False,True
+MiniLM (English),179,eligibility,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,POL-3.2,POL-9.1 | FAQ-Q4 | POL-10.1,0.611,False,False
+E5-base (multilingual),179,eligibility,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,POL-3.2,FAQ-Q4 | POL-3.2 | FAQ-Q16,0.842,False,True
+BGE-M3 (multilingual),179,eligibility,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,POL-3.2,POL-3.2 | FAQ-Q5 | FAQ-Q1,0.626,True,True
+MiniLM (English),180,eligibility,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,POL-3.2,POL-9.1 | CHARTER-6 | CHARTER-3,0.477,False,False
+E5-base (multilingual),180,eligibility,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,POL-3.2,POL-9.1 | FAQ-Q16 | POL-3.2,0.822,False,True
+BGE-M3 (multilingual),180,eligibility,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,POL-3.2,FAQ-Q16 | POL-9.1 | POL-3.2,0.571,False,True
+MiniLM (English),81,documents,en,direct,What should I bring to the verification exercise?,VER-4,VER-4 | VER-5 | VER-3,0.488,True,True
+E5-base (multilingual),81,documents,en,direct,What should I bring to the verification exercise?,VER-4,VER-5 | VER-4 | POL-7.2,0.829,False,True
+BGE-M3 (multilingual),81,documents,en,direct,What should I bring to the verification exercise?,VER-4,VER-5 | VER-4 | POL-7.2,0.661,False,True
+MiniLM (English),82,documents,en,direct,Do I need the original copies of my documents for verification?,VER-4,VER-4 | AMD2-2 | PRIV-5,0.396,True,True
+E5-base (multilingual),82,documents,en,direct,Do I need the original copies of my documents for verification?,VER-4,AMD2-1 | VER-4 | POL-7.2,0.825,False,True
+BGE-M3 (multilingual),82,documents,en,direct,Do I need the original copies of my documents for verification?,VER-4,VER-4 | VER-5 | POL-7.2,0.591,True,True
+MiniLM (English),83,documents,pcm,direct,Wetin I suppose bring to di verification exercise?,VER-4,VER-4 | VER-5 | POL-7.2,0.398,True,True
+E5-base (multilingual),83,documents,pcm,direct,Wetin I suppose bring to di verification exercise?,VER-4,VER-3 | AMD2-1 | POL-7.2,0.797,False,False
+BGE-M3 (multilingual),83,documents,pcm,direct,Wetin I suppose bring to di verification exercise?,VER-4,VER-5 | POL-7.2 | AMD2-1,0.54,False,False
+MiniLM (English),84,documents,pcm,direct,Shey I need di original copies of my document wey I go use verification?,VER-4,GUIDE-3 | AMD2-2 | VER-4,0.434,False,True
+E5-base (multilingual),84,documents,pcm,direct,Shey I need di original copies of my document wey I go use verification?,VER-4,VER-4 | AMD2-1 | POL-7.2,0.826,True,True
+BGE-M3 (multilingual),84,documents,pcm,direct,Shey I need di original copies of my document wey I go use verification?,VER-4,POL-7.2 | VER-4 | VER-5,0.612,False,True
+MiniLM (English),85,documents,en,direct,What file format should my uploaded documents be in?,GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,0.42,True,True
+E5-base (multilingual),85,documents,en,direct,What file format should my uploaded documents be in?,GUIDE-3,GUIDE-3 | VER-4 | GUIDE-6,0.872,True,True
+BGE-M3 (multilingual),85,documents,en,direct,What file format should my uploaded documents be in?,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,0.656,True,True
+MiniLM (English),86,documents,en,direct,"Can I upload my documents as JPG, and how big can each file be?",GUIDE-3,GUIDE-3 | GUIDE-6 | FAQ-Q17,0.438,True,True
+E5-base (multilingual),86,documents,en,direct,"Can I upload my documents as JPG, and how big can each file be?",GUIDE-3,GUIDE-3 | FAQ-Q6 | VER-4,0.871,True,True
+BGE-M3 (multilingual),86,documents,en,direct,"Can I upload my documents as JPG, and how big can each file be?",GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,0.631,True,True
+MiniLM (English),87,documents,pcm,direct,Which file format I suppose get for document dem wey I upload?,GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,0.415,True,True
+E5-base (multilingual),87,documents,pcm,direct,Which file format I suppose get for document dem wey I upload?,GUIDE-3,GUIDE-3 | VER-4 | POL-5.2,0.852,True,True
+BGE-M3 (multilingual),87,documents,pcm,direct,Which file format I suppose get for document dem wey I upload?,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,0.634,True,True
+MiniLM (English),88,documents,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",GUIDE-3,GUIDE-3 | VER-4 | GUIDE-6,0.348,True,True
+E5-base (multilingual),88,documents,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",GUIDE-3,GUIDE-3 | VER-4 | GUIDE-6,0.859,True,True
+BGE-M3 (multilingual),88,documents,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,0.624,True,True
+MiniLM (English),89,documents,en,direct,I lost my student ID card. What can I attach instead?,POL-5.4,POL-5.4 | FAQ-Q7 | FEES-F15,0.677,True,True
+E5-base (multilingual),89,documents,en,direct,I lost my student ID card. What can I attach instead?,POL-5.4,POL-5.4 | FAQ-Q7 | FEES-F15,0.855,True,True
+BGE-M3 (multilingual),89,documents,en,direct,I lost my student ID card. What can I attach instead?,POL-5.4,POL-5.4 | FEES-F15 | PAY-5,0.722,True,True
+MiniLM (English),90,documents,en,indirect,My ID card is missing. What will the office accept in its place?,POL-5.4,POL-5.4 | FEES-F15 | FAQ-Q7,0.48,True,True
+E5-base (multilingual),90,documents,en,indirect,My ID card is missing. What will the office accept in its place?,POL-5.4,POL-5.4 | FEES-F15 | AMD2-1,0.849,True,True
+BGE-M3 (multilingual),90,documents,en,indirect,My ID card is missing. What will the office accept in its place?,POL-5.4,POL-5.4 | PAY-5 | FEES-F15,0.678,True,True
+MiniLM (English),91,documents,pcm,direct,I lose my student ID card. Wetin I fit attach instead,POL-5.4,POL-5.4 | FAQ-Q7 | GUIDE-2,0.656,True,True
+E5-base (multilingual),91,documents,pcm,direct,I lose my student ID card. Wetin I fit attach instead,POL-5.4,POL-5.4 | FEES-F15 | CHARTER-2,0.835,True,True
+BGE-M3 (multilingual),91,documents,pcm,direct,I lose my student ID card. Wetin I fit attach instead,POL-5.4,POL-5.4 | FEES-F15 | GUIDE-6,0.712,True,True
+MiniLM (English),92,documents,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,POL-5.4,POL-5.4 | PAY-2 | PRIV-6,0.452,True,True
+E5-base (multilingual),92,documents,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,POL-5.4,POL-5.4 | AMD2-1 | VER-3,0.812,True,True
+BGE-M3 (multilingual),92,documents,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,POL-5.4,POL-5.4 | PAY-5 | GUIDE-7,0.618,True,True
+MiniLM (English),105,documents,en,direct,My father died. Which document can I use instead of the income letter?,POL-5.2,POL-5.2 | GUIDE-2 | GUIDE-3,0.501,True,True
+E5-base (multilingual),105,documents,en,direct,My father died. Which document can I use instead of the income letter?,POL-5.2,POL-5.2 | GUIDE-3 | PRIV-3,0.84,True,True
+BGE-M3 (multilingual),105,documents,en,direct,My father died. Which document can I use instead of the income letter?,POL-5.2,POL-5.2 | POL-5.4 | GUIDE-7,0.542,True,True
+MiniLM (English),106,documents,en,indirect,My sponsor passed away last year. What proof will the panel accept?,POL-5.2,POL-5.2 | POL-7.1 | POL-7.5,0.442,True,True
+E5-base (multilingual),106,documents,en,indirect,My sponsor passed away last year. What proof will the panel accept?,POL-5.2,POL-5.2 | POL-7.3 | VER-3,0.842,True,True
+BGE-M3 (multilingual),106,documents,en,indirect,My sponsor passed away last year. What proof will the panel accept?,POL-5.2,POL-5.2 | POL-7.3 | POL-12.2,0.528,True,True
+MiniLM (English),107,documents,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,POL-5.2,POL-5.2 | GUIDE-2 | GUIDE-3,0.463,True,True
+E5-base (multilingual),107,documents,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,POL-5.2,POL-5.2 | GUIDE-3 | PRIV-3,0.825,True,True
+BGE-M3 (multilingual),107,documents,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,POL-5.2,POL-5.2 | PRIV-2 | POL-5.4,0.526,True,True
+MiniLM (English),108,documents,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,POL-5.2,POL-5.2 | POL-10.1 | GUIDE-2,0.424,True,True
+E5-base (multilingual),108,documents,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,POL-5.2,POL-5.2 | VER-3 | POL-7.3,0.824,True,True
+BGE-M3 (multilingual),108,documents,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,POL-5.2,POL-7.3 | POL-5.2 | POL-12.2,0.52,False,True
+MiniLM (English),197,fees,en,direct,How much money will I get from Tier 2?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,0.58,True,True
+E5-base (multilingual),197,fees,en,direct,How much money will I get from Tier 2?,POL-4.1|FAQ-Q11,FAQ-Q11 | POL-7.4 | DISB-D04,0.861,True,True
+BGE-M3 (multilingual),197,fees,en,direct,How much money will I get from Tier 2?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,0.698,True,True
+MiniLM (English),198,fees,en,direct,How much does the Merit Support Award pay?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | POL-4.1,0.576,True,True
+E5-base (multilingual),198,fees,en,direct,How much does the Merit Support Award pay?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,0.86,True,True
+BGE-M3 (multilingual),198,fees,en,direct,How much does the Merit Support Award pay?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,0.716,True,True
+MiniLM (English),199,fees,pcm,direct,How moni I go get from Tier 2,POL-4.1|FAQ-Q11,DISB-D04 | DISB-D03 | DISB-D02,0.512,False,False
+E5-base (multilingual),199,fees,pcm,direct,How moni I go get from Tier 2,POL-4.1|FAQ-Q11,FAQ-Q11 | POL-7.4 | DISB-D04,0.86,True,True
+BGE-M3 (multilingual),199,fees,pcm,direct,How moni I go get from Tier 2,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,0.677,True,True
+MiniLM (English),200,fees,pcm,direct,How much di Merit Support Award dey pay?,POL-4.1|FAQ-Q11,DISB-D03 | FAQ-Q11 | DISB-D04,0.581,False,True
+E5-base (multilingual),200,fees,pcm,direct,How much di Merit Support Award dey pay?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,0.87,True,True
+BGE-M3 (multilingual),200,fees,pcm,direct,How much di Merit Support Award dey pay?,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,0.686,True,True
+MiniLM (English),201,fees,en,direct,Do I have to pay to apply for the bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FAQ-Q13 | POL-6.3,0.731,True,True
+E5-base (multilingual),201,fees,en,direct,Do I have to pay to apply for the bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | FAQ-Q4,0.871,True,True
+BGE-M3 (multilingual),201,fees,en,direct,Do I have to pay to apply for the bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,0.774,True,True
+MiniLM (English),202,fees,en,indirect,Is applying for the bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FRAUD-2 | FAQ-Q13 | FAQ-Q3,0.7,True,True
+E5-base (multilingual),202,fees,en,indirect,Is applying for the bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FRAUD-2 | FAQ-Q3 | CIR1-5,0.874,True,True
+BGE-M3 (multilingual),202,fees,en,indirect,Is applying for the bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,0.742,True,True
+MiniLM (English),203,fees,pcm,direct,Shey I need pay make I apply for di bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FAQ-Q13 | FAQ-Q4,0.569,True,True
+E5-base (multilingual),203,fees,pcm,direct,Shey I need pay make I apply for di bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q4 | FAQ-Q2 | FAQ-Q5,0.828,False,False
+BGE-M3 (multilingual),203,fees,pcm,direct,Shey I need pay make I apply for di bursary?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | CIR1-4 | CIR1-5,0.67,True,True
+MiniLM (English),204,fees,pcm,indirect,Shey you dey apply for di bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FRAUD-2 | FAQ-Q13 | FAQ-Q4,0.577,True,True
+E5-base (multilingual),204,fees,pcm,indirect,Shey you dey apply for di bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FRAUD-2 | FAQ-Q3 | CIR1-5,0.837,True,True
+BGE-M3 (multilingual),204,fees,pcm,indirect,Shey you dey apply for di bursary free?,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | POL-6.3,0.657,True,True
+MiniLM (English),205,fees,en,direct,How much does it cost to replace a lost student ID card?,FEES-F15,POL-5.4 | FEES-F15 | POL-6.3,0.725,False,True
+E5-base (multilingual),205,fees,en,direct,How much does it cost to replace a lost student ID card?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.879,False,True
+BGE-M3 (multilingual),205,fees,en,direct,How much does it cost to replace a lost student ID card?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.729,False,True
+MiniLM (English),206,fees,en,indirect,I lost my ID card. Is a new one free?,FEES-F15,POL-5.4 | FRAUD-2 | FEES-F15,0.545,False,True
+E5-base (multilingual),206,fees,en,indirect,I lost my ID card. Is a new one free?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.849,False,True
+BGE-M3 (multilingual),206,fees,en,indirect,I lost my ID card. Is a new one free?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.689,False,True
+MiniLM (English),207,fees,pcm,direct,wetin e go cost to replace my student ID card wey lost?,FEES-F15,POL-5.4 | FEES-F15 | CIR1-4,0.741,False,True
+E5-base (multilingual),207,fees,pcm,direct,wetin e go cost to replace my student ID card wey lost?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.876,False,True
+BGE-M3 (multilingual),207,fees,pcm,direct,wetin e go cost to replace my student ID card wey lost?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.736,False,True
+MiniLM (English),208,fees,pcm,indirect,I lose my ID card. Dem go give me new one free?,FEES-F15,POL-5.4 | FEES-F15 | FRAUD-2,0.546,False,True
+E5-base (multilingual),208,fees,pcm,indirect,I lose my ID card. Dem go give me new one free?,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,0.841,False,True
+BGE-M3 (multilingual),208,fees,pcm,indirect,I lose my ID card. Dem go give me new one free?,FEES-F15,POL-5.4 | FEES-F15 | PAY-5,0.658,False,True
+MiniLM (English),241,fees,en,direct,How much is the ICT and portal fee?,FEES-F07,FEES-F07 | FEES-F17 | FEES-F14,0.649,True,True
+E5-base (multilingual),241,fees,en,direct,How much is the ICT and portal fee?,FEES-F07,FEES-F07 | FRAUD-3 | FEES-F13,0.86,True,True
+BGE-M3 (multilingual),241,fees,en,direct,How much is the ICT and portal fee?,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,0.677,True,True
+MiniLM (English),242,fees,en,indirect,What does the university charge students for the portal each session?,FEES-F07,FEES-F07 | FEES-F09 | FEES-F13,0.641,True,True
+E5-base (multilingual),242,fees,en,indirect,What does the university charge students for the portal each session?,FEES-F07,FEES-F07 | FRAUD-3 | CIR1-5,0.822,True,True
+BGE-M3 (multilingual),242,fees,en,indirect,What does the university charge students for the portal each session?,FEES-F07,FEES-F07 | FEES-F09 | FRAUD-3,0.657,True,True
+MiniLM (English),243,fees,pcm,direct,How much be di ICT and portal fee?,FEES-F07,FEES-F07 | FEES-F17 | FEES-F14,0.636,True,True
+E5-base (multilingual),243,fees,pcm,direct,How much be di ICT and portal fee?,FEES-F07,FEES-F07 | FRAUD-3 | FEES-F13,0.858,True,True
+BGE-M3 (multilingual),243,fees,pcm,direct,How much be di ICT and portal fee?,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,0.651,True,True
+MiniLM (English),244,fees,pcm,indirect,Wetin di university dey charge students for di portal each session?,FEES-F07,FEES-F07 | FEES-F09 | FEES-F13,0.554,True,True
+E5-base (multilingual),244,fees,pcm,indirect,Wetin di university dey charge students for di portal each session?,FEES-F07,FEES-F07 | FRAUD-3 | FEES-F09,0.81,True,True
+BGE-M3 (multilingual),244,fees,pcm,indirect,Wetin di university dey charge students for di portal each session?,FEES-F07,FEES-F07 | FRAUD-3 | FEES-F15,0.604,True,True

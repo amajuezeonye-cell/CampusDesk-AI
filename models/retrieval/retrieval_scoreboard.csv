@@ -1,0 +1,4 @@
+model,recall@1 %,recall@3 %,recall@3 % en,recall@3 % pcm,recall@3 % direct,recall@3 % indirect
+BGE-M3 (multilingual),71.9,93.8,96.9,90.6,97.7,85.0
+E5-base (multilingual),70.3,87.5,93.8,81.2,90.9,80.0
+MiniLM (English),67.2,82.8,90.6,75.0,86.4,75.0

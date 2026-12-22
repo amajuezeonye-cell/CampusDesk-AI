@@ -1,0 +1,2 @@
+model,val_macro_f1_words,val_macro_f1_letters,test_accuracy,test_macro_f1
+TF-IDF + LogReg (letters),0.564,0.565,0.75,0.709

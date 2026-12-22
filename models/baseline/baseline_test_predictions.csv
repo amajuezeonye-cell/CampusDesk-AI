@@ -1,0 +1,33 @@
+family_id,intent,lang,style,text,predicted,correct,confidence
+DL01,deadline,en,direct,When is the closing date for the bursary application?,deadline,True,0.6449027291567175
+DL01,deadline,en,indirect,Is the bursary portal still open?,deadline,True,0.48654238160650914
+DL01,deadline,pcm,direct,Wen be di closin date for di bursary application?,deadline,True,0.6205581617040213
+DL01,deadline,pcm,indirect,Shey di bursary portal still dey open?,deadline,True,0.5150685458295111
+DL15,deadline,en,direct,What time should I arrive for verification?,deadline,True,0.4118533369601639
+DL15,deadline,en,indirect,Will they still attend to me if I reach the verification hall at 2:30 pm?,deadline,True,0.5302803452681949
+DL15,deadline,pcm,direct,which time I suppose arrive for verification?,deadline,True,0.39099903985257056
+DL15,deadline,pcm,indirect,Dem go still attend me if I reach di verification hall for 2:30 pm?,deadline,True,0.508510601103629
+DC01,documents,en,direct,What documents do I need to apply for the bursary?,documents,True,0.44461692582810325
+DC01,documents,en,indirect,What should I have ready before I start the online form?,deadline,False,0.3956313559347418
+DC01,documents,pcm,direct,which document I need to apply for di bursary?,documents,True,0.47946039187611544
+DC01,documents,pcm,indirect,Wetin I suppose prepare befor I start di online form?,deadline,False,0.312021450231426
+DC16,documents,en,direct,Must I upload new documents if I switch from Tier 2 to Tier 1?,documents,True,0.5049901329513589
+DC16,documents,en,indirect,I changed my mind and moved to the Hardship Award. What else must I add to my form?,documents,True,0.4806084983916691
+DC16,documents,pcm,direct,Shey make I upload new document if I switch from Tier 2 to Tier 1,documents,True,0.597592446045614
+DC16,documents,pcm,indirect,I change my mind kom move to di Hardship Award. Wetin oda I need join for my form?,documents,True,0.46296501788513417
+EL01,eligibility,en,direct,Who is allowed to apply for the bursary?,eligibility,True,0.5516587384503032
+EL01,eligibility,en,indirect,Is the bursary open to every student?,eligibility,True,0.3609613073358394
+EL01,eligibility,pcm,direct,Who dem go fit apply for di bursary?,eligibility,True,0.6452505208969216
+EL01,eligibility,pcm,indirect,Shey di bursary dey open to Evri student?,eligibility,True,0.35786146642815564
+EL16,eligibility,en,direct,Can a 500 level student apply?,eligibility,True,0.5837655289747128
+EL16,eligibility,en,indirect,I'm in my final year of a five-year course. Can I still be considered?,eligibility,True,0.3958780123500891
+EL16,eligibility,pcm,direct,Shey 500 level student fit apply?,eligibility,True,0.5630113631458689
+EL16,eligibility,pcm,indirect,I dey final year of five-year course. Dem fit still consider me?,eligibility,True,0.3785262555235017
+FE01,fees,en,direct,How much is the Tier 1 award?,fees,True,0.6494829571292957
+FE01,fees,en,indirect,What is the Hardship Award worth?,documents,False,0.2873554960967544
+FE01,fees,pcm,direct,How much be di Tier 1 award?,fees,True,0.6414743963342828
+FE01,fees,pcm,indirect,Wetin di Hardship Award worth?,documents,False,0.30376102636760877
+FE16,fees,en,direct,Do I have to pay back the bursary?,eligibility,False,0.41940000971628455
+FE16,fees,en,indirect,Is the bursary a loan I'll have to return later?,eligibility,False,0.3129134626224334
+FE16,fees,pcm,direct,i go need pay back di bursary?,eligibility,False,0.35436003297041835
+FE16,fees,pcm,indirect,Shey di bursary be loan wey I go need return later?,deadline,False,0.30996518650068855

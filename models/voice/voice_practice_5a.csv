@@ -1,0 +1,21 @@
+file,lang,setting,intended,transcript,keys_kept,keys_total,wer
+en1.m4a,en,small,What is the closing date for the bursary application?,What is the closing date for the BOSRI application?,2,3,0.11
+en1.m4a,en,small + hint,What is the closing date for the bursary application?,What is the closing date for the bursary application?,3,3,0.0
+en1.m4a,en,large-v3-turbo,What is the closing date for the bursary application?,What is the closing date for the bursary application?,3,3,0.0
+en1.m4a,en,large-v3-turbo + hint,What is the closing date for the bursary application?,What is the closing date for the bursary application?,3,3,0.0
+en2.m4a,en,small,How much is the first instalment of the Hardship Award?,How much is the first installment of the Hatship Award?,2,3,0.1
+en2.m4a,en,small + hint,How much is the first instalment of the Hardship Award?,How much is the first instalment of the Hardship Award?,3,3,0.0
+en2.m4a,en,large-v3-turbo,How much is the first instalment of the Hardship Award?,How much is the first installment of the Hatship Award?,2,3,0.1
+en2.m4a,en,large-v3-turbo + hint,How much is the first instalment of the Hardship Award?,How much is the first instalment of the Hardship Award?,3,3,0.0
+pcm1.m4a,pcm,small,Wetin be di closing date for di bursary application?,Let's envy the closing dates for the Bosria application.,2,3,0.78
+pcm1.m4a,pcm,small + hint,Wetin be di closing date for di bursary application?,Wetin be the closing dates for the bursary application.,3,3,0.33
+pcm1.m4a,pcm,large-v3-turbo,Wetin be di closing date for di bursary application?,Waiting with the closing dates for the post reapplication.,2,3,0.78
+pcm1.m4a,pcm,large-v3-turbo + hint,Wetin be di closing date for di bursary application?,Waitin with the closing dates for the bursary application.,3,3,0.56
+pcm2.m4a,pcm,small,Wia dem go do di document verification?,where them go through the documents verification.,2,2,0.71
+pcm2.m4a,pcm,small + hint,Wia dem go do di document verification?,"Wear them, go through the document verification.",2,2,0.57
+pcm2.m4a,pcm,large-v3-turbo,Wia dem go do di document verification?,where then go through the document verification.,2,2,0.57
+pcm2.m4a,pcm,large-v3-turbo + hint,Wia dem go do di document verification?,Where them go through the document verification.,2,2,0.57
+pcm3.m4a,pcm,small,How much dem dey collect to replace student ID card?,How much time did Colette replace today's ID card?,2,3,0.6
+pcm3.m4a,pcm,small + hint,How much dem dey collect to replace student ID card?,How much time did Collette replace student ID card?,3,3,0.4
+pcm3.m4a,pcm,large-v3-turbo,How much dem dey collect to replace student ID card?,How much time they collect to replace student's ID card?,3,3,0.3
+pcm3.m4a,pcm,large-v3-turbo + hint,How much dem dey collect to replace student ID card?,How much did they collect to replace student ID card?,3,3,0.2

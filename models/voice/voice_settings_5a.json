@@ -1,0 +1,7 @@
+{
+  "whisper_model": "openai/whisper-small",
+  "use_hint": true,
+  "hint": "Palmgrove University Student Support Bursary: bursary application, closing date, Hardship Award, first instalment, document verification, student ID card. Pidgin: wetin, dem, di, dey, wia, abeg, una, fit.",
+  "language": "en",
+  "audio_loader": "ffmpeg to 16 kHz mono float32"
+}

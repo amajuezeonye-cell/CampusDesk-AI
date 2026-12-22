@@ -1,0 +1,6 @@
+row_id,tier,award_name,instalment,percent,amount_ngn,pay_by_date,condition
+D01,Tier 1,Hardship Award,First instalment,60,90000,2026-12-18,Award accepted on the student portal by 7 December 2026
+D02,Tier 1,Hardship Award,Second instalment,40,60000,2027-04-30,Course registration for the second semester completed
+D03,Tier 2,Merit Support Award,First instalment,60,48000,2026-12-18,Award accepted on the student portal by 7 December 2026
+D04,Tier 2,Merit Support Award,Second instalment,40,32000,2027-04-30,Course registration for the second semester completed
+D05,All tiers,Corrections payment run,Failed payments only,,,Last Friday of each month,For payments that failed because of wrong bank details; paid after the student corrects the details

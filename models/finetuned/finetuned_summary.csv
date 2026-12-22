@@ -1,0 +1,2 @@
+model,best_epoch,val_macro_f1,test_accuracy,test_macro_f1
+Davlan/afro-xlmr-base (fine-tuned),5.0,0.937,1.0,1.0

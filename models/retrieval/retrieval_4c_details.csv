@@ -1,0 +1,193 @@
+version,q_id,lang,style,text,intent_true,intent_predicted,gold_ids,sent_to_qwen,hit
+4b: meaning only,5,en,direct,Has the application deadline been extended?,deadline,,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
+4b: meaning only,6,en,indirect,Did the bursary office give us more time to apply?,deadline,,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
+4b: meaning only,7,pcm,direct,Shey dem extend di application deadline?,deadline,,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
+4b: meaning only,8,pcm,indirect,Shey di bursary office give us more time to apply?,deadline,,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
+4b: meaning only,21,en,direct,When will the bursary results come out?,deadline,,VER-6|CIR1-2,VER-6 | CIR1-2 | PAY-1,True
+4b: meaning only,22,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,deadline,,VER-6|CIR1-2,PAY-1 | FAQ-Q8 | VER-6,True
+4b: meaning only,23,pcm,direct,Wen di bursary result go kom out?,deadline,,VER-6|CIR1-2,VER-6 | PAY-1 | FAQ-Q8,True
+4b: meaning only,24,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,deadline,,VER-6|CIR1-2,VER-6 | PAY-1 | FAQ-Q8,True
+4b: meaning only,25,en,direct,How many days do I have to accept the award?,deadline,,PAY-1|CIR1-2,PAY-1 | DISB-D01 | DISB-D03,True
+4b: meaning only,26,en,direct,What is the deadline for accepting my award after the results?,deadline,,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
+4b: meaning only,27,pcm,direct,How many days I go take accept di award?,deadline,,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
+4b: meaning only,28,pcm,direct,Wetin be di deadline for accepting my award afta di result?,deadline,,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
+4b: meaning only,41,en,direct,Until when can I edit my submitted application?,deadline,,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,True
+4b: meaning only,42,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,deadline,,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | PAY-4 | GUIDE-6,False
+4b: meaning only,43,pcm,direct,Until wen I fit edit my application wey dem submit?,deadline,,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | PRIV-5,True
+4b: meaning only,44,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,deadline,,GUIDE-5|AMD1-3|FAQ-Q6,PAY-4 | FAQ-Q15 | GUIDE-6,False
+4b: meaning only,137,en,direct,What is the minimum CGPA to apply?,eligibility,,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
+4b: meaning only,138,en,direct,My CGPA is 2.4. Do I meet the requirement?,eligibility,,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
+4b: meaning only,139,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,eligibility,,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
+4b: meaning only,140,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,eligibility,,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | POL-7.4,True
+4b: meaning only,149,en,direct,I already have a full scholarship. Can I still apply?,eligibility,,POL-3.2,FAQ-Q13 | AMD1-3 | POL-3.2,True
+4b: meaning only,150,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,eligibility,,POL-3.2,POL-3.2 | FAQ-Q1 | FAQ-Q16,True
+4b: meaning only,151,pcm,direct,"I don get full scholarship, I fit still apply?",eligibility,,POL-3.2,FAQ-Q13 | POL-3.2 | FAQ-Q3,True
+4b: meaning only,152,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,eligibility,,POL-3.2,FAQ-Q16 | FAQ-Q3 | FAQ-Q13,False
+4b: meaning only,161,en,direct,Can international students apply for the bursary?,eligibility,,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q1,True
+4b: meaning only,162,en,direct,Are foreign students eligible for the Student Support Bursary?,eligibility,,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
+4b: meaning only,163,pcm,direct,Can international student apply for di bursary?,eligibility,,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.2,True
+4b: meaning only,164,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,eligibility,,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
+4b: meaning only,177,en,direct,Can a student who is suspended apply for the bursary?,eligibility,,POL-3.2,POL-3.2 | FAQ-Q1 | POL-9.1,True
+4b: meaning only,178,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,eligibility,,POL-3.2,FAQ-Q16 | POL-9.1 | POL-3.2,True
+4b: meaning only,179,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,eligibility,,POL-3.2,POL-3.2 | FAQ-Q5 | FAQ-Q1,True
+4b: meaning only,180,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,eligibility,,POL-3.2,FAQ-Q16 | POL-9.1 | POL-3.2,True
+4b: meaning only,81,en,direct,What should I bring to the verification exercise?,documents,,VER-4,VER-5 | VER-4 | POL-7.2,True
+4b: meaning only,82,en,direct,Do I need the original copies of my documents for verification?,documents,,VER-4,VER-4 | VER-5 | POL-7.2,True
+4b: meaning only,83,pcm,direct,Wetin I suppose bring to di verification exercise?,documents,,VER-4,VER-5 | POL-7.2 | AMD2-1,False
+4b: meaning only,84,pcm,direct,Shey I need di original copies of my document wey I go use verification?,documents,,VER-4,POL-7.2 | VER-4 | VER-5,True
+4b: meaning only,85,en,direct,What file format should my uploaded documents be in?,documents,,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
+4b: meaning only,86,en,direct,"Can I upload my documents as JPG, and how big can each file be?",documents,,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
+4b: meaning only,87,pcm,direct,Which file format I suppose get for document dem wey I upload?,documents,,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
+4b: meaning only,88,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",documents,,GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,True
+4b: meaning only,89,en,direct,I lost my student ID card. What can I attach instead?,documents,,POL-5.4,POL-5.4 | FEES-F15 | PAY-5,True
+4b: meaning only,90,en,indirect,My ID card is missing. What will the office accept in its place?,documents,,POL-5.4,POL-5.4 | PAY-5 | FEES-F15,True
+4b: meaning only,91,pcm,direct,I lose my student ID card. Wetin I fit attach instead,documents,,POL-5.4,POL-5.4 | FEES-F15 | GUIDE-6,True
+4b: meaning only,92,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,documents,,POL-5.4,POL-5.4 | PAY-5 | GUIDE-7,True
+4b: meaning only,105,en,direct,My father died. Which document can I use instead of the income letter?,documents,,POL-5.2,POL-5.2 | POL-5.4 | GUIDE-7,True
+4b: meaning only,106,en,indirect,My sponsor passed away last year. What proof will the panel accept?,documents,,POL-5.2,POL-5.2 | POL-7.3 | POL-12.2,True
+4b: meaning only,107,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,documents,,POL-5.2,POL-5.2 | PRIV-2 | POL-5.4,True
+4b: meaning only,108,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,documents,,POL-5.2,POL-7.3 | POL-5.2 | POL-12.2,True
+4b: meaning only,197,en,direct,How much money will I get from Tier 2?,fees,,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
+4b: meaning only,198,en,direct,How much does the Merit Support Award pay?,fees,,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
+4b: meaning only,199,pcm,direct,How moni I go get from Tier 2,fees,,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
+4b: meaning only,200,pcm,direct,How much di Merit Support Award dey pay?,fees,,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
+4b: meaning only,201,en,direct,Do I have to pay to apply for the bursary?,fees,,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
+4b: meaning only,202,en,indirect,Is applying for the bursary free?,fees,,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
+4b: meaning only,203,pcm,direct,Shey I need pay make I apply for di bursary?,fees,,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | CIR1-4 | CIR1-5,True
+4b: meaning only,204,pcm,indirect,Shey you dey apply for di bursary free?,fees,,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | POL-6.3,True
+4b: meaning only,205,en,direct,How much does it cost to replace a lost student ID card?,fees,,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
+4b: meaning only,206,en,indirect,I lost my ID card. Is a new one free?,fees,,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
+4b: meaning only,207,pcm,direct,wetin e go cost to replace my student ID card wey lost?,fees,,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
+4b: meaning only,208,pcm,indirect,I lose my ID card. Dem go give me new one free?,fees,,FEES-F15,POL-5.4 | FEES-F15 | PAY-5,True
+4b: meaning only,241,en,direct,How much is the ICT and portal fee?,fees,,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
+4b: meaning only,242,en,indirect,What does the university charge students for the portal each session?,fees,,FEES-F07,FEES-F07 | FEES-F09 | FRAUD-3,True
+4b: meaning only,243,pcm,direct,How much be di ICT and portal fee?,fees,,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
+4b: meaning only,244,pcm,indirect,Wetin di university dey charge students for di portal each session?,fees,,FEES-F07,FEES-F07 | FRAUD-3 | FEES-F15,True
++ intent bonus,5,en,direct,Has the application deadline been extended?,deadline,deadline,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
++ intent bonus,6,en,indirect,Did the bursary office give us more time to apply?,deadline,deadline,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
++ intent bonus,7,pcm,direct,Shey dem extend di application deadline?,deadline,deadline,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
++ intent bonus,8,pcm,indirect,Shey di bursary office give us more time to apply?,deadline,deadline,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
++ intent bonus,21,en,direct,When will the bursary results come out?,deadline,deadline,VER-6|CIR1-2,VER-6 | CIR1-2 | PAY-1,True
++ intent bonus,22,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,deadline,deadline,VER-6|CIR1-2,PAY-1 | VER-6 | FAQ-Q12,True
++ intent bonus,23,pcm,direct,Wen di bursary result go kom out?,deadline,deadline,VER-6|CIR1-2,VER-6 | PAY-1 | CIR1-2,True
++ intent bonus,24,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,deadline,deadline,VER-6|CIR1-2,VER-6 | PAY-1 | VER-1,True
++ intent bonus,25,en,direct,How many days do I have to accept the award?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D01 | DISB-D03,True
++ intent bonus,26,en,direct,What is the deadline for accepting my award after the results?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ intent bonus,27,pcm,direct,How many days I go take accept di award?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ intent bonus,28,pcm,direct,Wetin be di deadline for accepting my award afta di result?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ intent bonus,41,en,direct,Until when can I edit my submitted application?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,True
++ intent bonus,42,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | GUIDE-5 | FAQ-Q6,True
++ intent bonus,43,pcm,direct,Until wen I fit edit my application wey dem submit?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,True
++ intent bonus,44,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | GUIDE-5 | FAQ-Q6,True
++ intent bonus,137,en,direct,What is the minimum CGPA to apply?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ intent bonus,138,en,direct,My CGPA is 2.4. Do I meet the requirement?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ intent bonus,139,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ intent bonus,140,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | POL-7.4,True
++ intent bonus,149,en,direct,I already have a full scholarship. Can I still apply?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q4 | FAQ-Q5,True
++ intent bonus,150,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q1 | FAQ-Q9,True
++ intent bonus,151,pcm,direct,"I don get full scholarship, I fit still apply?",eligibility,eligibility,POL-3.2,POL-3.2 | CIR1-3 | FAQ-Q1,True
++ intent bonus,152,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q16 | POL-9.1,True
++ intent bonus,161,en,direct,Can international students apply for the bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q1,True
++ intent bonus,162,en,direct,Are foreign students eligible for the Student Support Bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
++ intent bonus,163,pcm,direct,Can international student apply for di bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.2,True
++ intent bonus,164,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
++ intent bonus,177,en,direct,Can a student who is suspended apply for the bursary?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q1 | POL-9.1,True
++ intent bonus,178,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,eligibility,deadline,POL-3.2,FAQ-Q16 | POL-9.1 | FAQ-Q15,False
++ intent bonus,179,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q5 | FAQ-Q1,True
++ intent bonus,180,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,eligibility,deadline,POL-3.2,FAQ-Q15 | VER-1 | GUIDE-5,False
++ intent bonus,81,en,direct,What should I bring to the verification exercise?,documents,documents,VER-4,VER-5 | VER-4 | POL-7.2,True
++ intent bonus,82,en,direct,Do I need the original copies of my documents for verification?,documents,documents,VER-4,VER-4 | VER-5 | POL-7.2,True
++ intent bonus,83,pcm,direct,Wetin I suppose bring to di verification exercise?,documents,documents,VER-4,VER-5 | POL-7.2 | VER-4,True
++ intent bonus,84,pcm,direct,Shey I need di original copies of my document wey I go use verification?,documents,documents,VER-4,POL-7.2 | VER-4 | VER-5,True
++ intent bonus,85,en,direct,What file format should my uploaded documents be in?,documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ intent bonus,86,en,direct,"Can I upload my documents as JPG, and how big can each file be?",documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ intent bonus,87,pcm,direct,Which file format I suppose get for document dem wey I upload?,documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ intent bonus,88,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,True
++ intent bonus,89,en,direct,I lost my student ID card. What can I attach instead?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | CIR1-4,True
++ intent bonus,90,en,indirect,My ID card is missing. What will the office accept in its place?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | POL-10.1,True
++ intent bonus,91,pcm,direct,I lose my student ID card. Wetin I fit attach instead,documents,documents,POL-5.4,POL-5.4 | GUIDE-6 | PAY-5,True
++ intent bonus,92,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | GUIDE-7,True
++ intent bonus,105,en,direct,My father died. Which document can I use instead of the income letter?,documents,documents,POL-5.2,POL-5.2 | POL-5.4 | CIR1-4,True
++ intent bonus,106,en,indirect,My sponsor passed away last year. What proof will the panel accept?,documents,documents,POL-5.2,POL-5.2 | POL-7.3 | POL-10.1,True
++ intent bonus,107,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,documents,documents,POL-5.2,POL-5.2 | POL-5.4 | POL-5.1,True
++ intent bonus,108,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,documents,documents,POL-5.2,POL-5.2 | POL-7.3 | POL-12.2,True
++ intent bonus,197,en,direct,How much money will I get from Tier 2?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
++ intent bonus,198,en,direct,How much does the Merit Support Award pay?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
++ intent bonus,199,pcm,direct,How moni I go get from Tier 2,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
++ intent bonus,200,pcm,direct,How much di Merit Support Award dey pay?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
++ intent bonus,201,en,direct,Do I have to pay to apply for the bursary?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
++ intent bonus,202,en,indirect,Is applying for the bursary free?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
++ intent bonus,203,pcm,direct,Shey I need pay make I apply for di bursary?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | CIR1-5 | FRAUD-2,True
++ intent bonus,204,pcm,indirect,Shey you dey apply for di bursary free?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | POL-6.3,True
++ intent bonus,205,en,direct,How much does it cost to replace a lost student ID card?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
++ intent bonus,206,en,indirect,I lost my ID card. Is a new one free?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
++ intent bonus,207,pcm,direct,wetin e go cost to replace my student ID card wey lost?,fees,fees,FEES-F15,FEES-F15 | POL-5.4 | FEES-F13,True
++ intent bonus,208,pcm,indirect,I lose my ID card. Dem go give me new one free?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | PAY-5,True
++ intent bonus,241,en,direct,How much is the ICT and portal fee?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
++ intent bonus,242,en,indirect,What does the university charge students for the portal each session?,fees,fees,FEES-F07,FEES-F07 | FEES-F09 | FEES-F15,True
++ intent bonus,243,pcm,direct,How much be di ICT and portal fee?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
++ intent bonus,244,pcm,indirect,Wetin di university dey charge students for di portal each session?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F09,True
++ amendments (full 4c),5,en,direct,Has the application deadline been extended?,deadline,deadline,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
++ amendments (full 4c),6,en,indirect,Did the bursary office give us more time to apply?,deadline,deadline,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
++ amendments (full 4c),7,pcm,direct,Shey dem extend di application deadline?,deadline,deadline,AMD1-1|AMD1-3,AMD1-1 | AMD1-3 | CIR1-2,True
++ amendments (full 4c),8,pcm,indirect,Shey di bursary office give us more time to apply?,deadline,deadline,AMD1-1|AMD1-3,CIR1-2 | AMD1-1 | PAY-1,True
++ amendments (full 4c),21,en,direct,When will the bursary results come out?,deadline,deadline,VER-6|CIR1-2,VER-6 | CIR1-2 | PAY-1 | AMD1-1,True
++ amendments (full 4c),22,en,indirect,I'm still waiting to hear if I got the bursary. Are the results out yet?,deadline,deadline,VER-6|CIR1-2,PAY-1 | VER-6 | FAQ-Q12,True
++ amendments (full 4c),23,pcm,direct,Wen di bursary result go kom out?,deadline,deadline,VER-6|CIR1-2,VER-6 | PAY-1 | CIR1-2 | AMD1-1,True
++ amendments (full 4c),24,pcm,indirect,I still dey wait to hear if I get di bursary. Shey di result don out yet?,deadline,deadline,VER-6|CIR1-2,VER-6 | PAY-1 | VER-1,True
++ amendments (full 4c),25,en,direct,How many days do I have to accept the award?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D01 | DISB-D03,True
++ amendments (full 4c),26,en,direct,What is the deadline for accepting my award after the results?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ amendments (full 4c),27,pcm,direct,How many days I go take accept di award?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ amendments (full 4c),28,pcm,direct,Wetin be di deadline for accepting my award afta di result?,deadline,deadline,PAY-1|CIR1-2,PAY-1 | DISB-D03 | DISB-D01,True
++ amendments (full 4c),41,en,direct,Until when can I edit my submitted application?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,True
++ amendments (full 4c),42,en,indirect,I made a mistake in my form after submitting. Is it too late to correct it?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | GUIDE-5 | FAQ-Q6,True
++ amendments (full 4c),43,pcm,direct,Until wen I fit edit my application wey dem submit?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,GUIDE-5 | FAQ-Q6 | AMD1-3,True
++ amendments (full 4c),44,pcm,indirect,I make mistake for my form afta dey submit am. E too late to correct am?,deadline,deadline,GUIDE-5|AMD1-3|FAQ-Q6,FAQ-Q15 | GUIDE-5 | FAQ-Q6,True
++ amendments (full 4c),137,en,direct,What is the minimum CGPA to apply?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ amendments (full 4c),138,en,direct,My CGPA is 2.4. Do I meet the requirement?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ amendments (full 4c),139,pcm,direct,Wetin be di minimum CGPA wey dem go apply?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | FAQ-Q1,True
++ amendments (full 4c),140,pcm,direct,My CGPA na 2.4. Do I meet di requirement?,eligibility,eligibility,POL-3.1|CIR1-3|FAQ-Q1,CIR1-3 | POL-3.1 | POL-7.4,True
++ amendments (full 4c),149,en,direct,I already have a full scholarship. Can I still apply?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q4 | FAQ-Q5,True
++ amendments (full 4c),150,en,indirect,I'm already on a full-tuition scholarship. Would that stop me from getting this bursary too?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q1 | FAQ-Q9,True
++ amendments (full 4c),151,pcm,direct,"I don get full scholarship, I fit still apply?",eligibility,eligibility,POL-3.2,POL-3.2 | CIR1-3 | FAQ-Q1,True
++ amendments (full 4c),152,pcm,indirect,I don dey full-tuition scholarship. Would dat stop me say I no get dis bursary too?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q16 | POL-9.1,True
++ amendments (full 4c),161,en,direct,Can international students apply for the bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | FAQ-Q1,True
++ amendments (full 4c),162,en,direct,Are foreign students eligible for the Student Support Bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
++ amendments (full 4c),163,pcm,direct,Can international student apply for di bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,FAQ-Q5 | POL-3.4 | POL-3.2,True
++ amendments (full 4c),164,pcm,direct,Shey foreign student dey eligible for di Student Support Bursary?,eligibility,eligibility,POL-3.4|FAQ-Q5,POL-3.4 | FAQ-Q5 | FAQ-Q1,True
++ amendments (full 4c),177,en,direct,Can a student who is suspended apply for the bursary?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q1 | POL-9.1,True
++ amendments (full 4c),178,en,indirect,I'm serving a suspension right now. Is the bursary off the table for me?,eligibility,deadline,POL-3.2,FAQ-Q16 | POL-9.1 | FAQ-Q15,False
++ amendments (full 4c),179,pcm,direct,Can a student wey dem suspend dey apply for di bursary?,eligibility,eligibility,POL-3.2,POL-3.2 | FAQ-Q5 | FAQ-Q1,True
++ amendments (full 4c),180,pcm,indirect,I dey serve suspension now. Dat one mean say di bursary no go reach me?,eligibility,deadline,POL-3.2,FAQ-Q15 | VER-1 | GUIDE-5,False
++ amendments (full 4c),81,en,direct,What should I bring to the verification exercise?,documents,documents,VER-4,VER-5 | VER-4 | POL-7.2,True
++ amendments (full 4c),82,en,direct,Do I need the original copies of my documents for verification?,documents,documents,VER-4,VER-4 | VER-5 | POL-7.2,True
++ amendments (full 4c),83,pcm,direct,Wetin I suppose bring to di verification exercise?,documents,documents,VER-4,VER-5 | POL-7.2 | VER-4,True
++ amendments (full 4c),84,pcm,direct,Shey I need di original copies of my document wey I go use verification?,documents,documents,VER-4,POL-7.2 | VER-4 | VER-5,True
++ amendments (full 4c),85,en,direct,What file format should my uploaded documents be in?,documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ amendments (full 4c),86,en,direct,"Can I upload my documents as JPG, and how big can each file be?",documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ amendments (full 4c),87,pcm,direct,Which file format I suppose get for document dem wey I upload?,documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | CIR1-4,True
++ amendments (full 4c),88,pcm,direct,"I fit upload my document as JPG, and how big each file fit be?",documents,documents,GUIDE-3,GUIDE-3 | GUIDE-6 | VER-4,True
++ amendments (full 4c),89,en,direct,I lost my student ID card. What can I attach instead?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | CIR1-4,True
++ amendments (full 4c),90,en,indirect,My ID card is missing. What will the office accept in its place?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | POL-10.1,True
++ amendments (full 4c),91,pcm,direct,I lose my student ID card. Wetin I fit attach instead,documents,documents,POL-5.4,POL-5.4 | GUIDE-6 | PAY-5,True
++ amendments (full 4c),92,pcm,indirect,My ID card don dey miss. Wetin di office go accept for hin place?,documents,documents,POL-5.4,POL-5.4 | PAY-5 | GUIDE-7,True
++ amendments (full 4c),105,en,direct,My father died. Which document can I use instead of the income letter?,documents,documents,POL-5.2,POL-5.2 | POL-5.4 | CIR1-4,True
++ amendments (full 4c),106,en,indirect,My sponsor passed away last year. What proof will the panel accept?,documents,documents,POL-5.2,POL-5.2 | POL-7.3 | POL-10.1,True
++ amendments (full 4c),107,pcm,direct,My papa don die. Which document I fit use instead of di income letter?,documents,documents,POL-5.2,POL-5.2 | POL-5.4 | POL-5.1,True
++ amendments (full 4c),108,pcm,indirect,My sponsor die last year. Wetin di panel go accept as proof?,documents,documents,POL-5.2,POL-5.2 | POL-7.3 | POL-12.2,True
++ amendments (full 4c),197,en,direct,How much money will I get from Tier 2?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
++ amendments (full 4c),198,en,direct,How much does the Merit Support Award pay?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
++ amendments (full 4c),199,pcm,direct,How moni I go get from Tier 2,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D04 | DISB-D03,True
++ amendments (full 4c),200,pcm,direct,How much di Merit Support Award dey pay?,fees,fees,POL-4.1|FAQ-Q11,FAQ-Q11 | DISB-D03 | DISB-D04,True
++ amendments (full 4c),201,en,direct,Do I have to pay to apply for the bursary?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
++ amendments (full 4c),202,en,indirect,Is applying for the bursary free?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | CIR1-5,True
++ amendments (full 4c),203,pcm,direct,Shey I need pay make I apply for di bursary?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | CIR1-5 | FRAUD-2,True
++ amendments (full 4c),204,pcm,indirect,Shey you dey apply for di bursary free?,fees,fees,POL-6.3|FAQ-Q3|FRAUD-2|CIR1-5|FEES-F20,FAQ-Q3 | FRAUD-2 | POL-6.3,True
++ amendments (full 4c),205,en,direct,How much does it cost to replace a lost student ID card?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
++ amendments (full 4c),206,en,indirect,I lost my ID card. Is a new one free?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | FEES-F13,True
++ amendments (full 4c),207,pcm,direct,wetin e go cost to replace my student ID card wey lost?,fees,fees,FEES-F15,FEES-F15 | POL-5.4 | FEES-F13,True
++ amendments (full 4c),208,pcm,indirect,I lose my ID card. Dem go give me new one free?,fees,fees,FEES-F15,POL-5.4 | FEES-F15 | PAY-5,True
++ amendments (full 4c),241,en,direct,How much is the ICT and portal fee?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
++ amendments (full 4c),242,en,indirect,What does the university charge students for the portal each session?,fees,fees,FEES-F07,FEES-F07 | FEES-F09 | FEES-F15,True
++ amendments (full 4c),243,pcm,direct,How much be di ICT and portal fee?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F13,True
++ amendments (full 4c),244,pcm,indirect,Wetin di university dey charge students for di portal each session?,fees,fees,FEES-F07,FEES-F07 | FEES-F15 | FEES-F09,True
